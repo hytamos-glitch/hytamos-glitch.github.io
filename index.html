@@ -92,6 +92,9 @@ section{padding:20px 0 110px}
 .p-top{display:grid;grid-template-columns:1fr 1fr;gap:0}
 .p-info{padding:40px}
 .p-index{font-family:var(--serif);font-size:15px;color:var(--muted)}
+.sub{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;margin:0 0 20px}
+.sub:not(:first-of-type){margin-top:64px}
+.status.wip{background:#fdf0d5;color:#7a4a05}
 .status{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;background:var(--accent-soft);color:#1e3a8a;padding:5px 12px;border-radius:99px;margin-left:10px}
 .p-info h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.2vw,40px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 10px}
 .p-ctx{font-size:13.5px;color:var(--muted);margin-bottom:16px}
@@ -239,8 +242,9 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
     </div>
     <div class="tile c2 half"><small>Expérience data center</small><div class="num">3<span> mois</span></div><p>NOMAC (ACWA Power), centrales Nour I et II.</p></div>
     <div class="tile t-accent c2 half"><small>Certifications</small><div class="num">4</div><p>Cisco, Google, Fortinet, ANSSI.</p></div>
-    <div class="tile c3 half"><small>Projets menés à terme</small><div class="num">3</div><p>Cloud privé VMware, sécurité SCADA et sécurité d'un assistant IA (LLM).</p></div>
-    <div class="tile c3 half"><small>Tests du cloud privé</small><div class="num">10<span>/10</span></div><p>Objectifs validés pendant la campagne de tests.</p></div>
+    <div class="tile c2 half"><small>Projets en cours</small><div class="num">2</div><p>SmartApply (candidatures) et une plateforme de pentest.</p></div>
+    <div class="tile c2 half"><small>Projets menés à terme</small><div class="num">3</div><p>Cloud privé VMware, sécurité SCADA et sécurité d'un assistant IA (LLM).</p></div>
+    <div class="tile c2"><small>Tests du cloud privé</small><div class="num">10<span>/10</span></div><p>Objectifs validés pendant la campagne de tests.</p></div>
   </div>
 
   <section id="apropos" class="reveal">
@@ -249,8 +253,9 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
       <div class="text">
         <p class="lead">Un profil réseaux et sécurité, construit entre le terrain et les projets.</p>
         <p>Diplômé DUT en Gestion des Réseaux et Sécurité à l'EST Ouarzazate, je poursuis un Bachelor Réseaux, Cloud et Cybersécurité à l'EST Kelaat des Sraghna.</p>
-        <p>J'ai passé trois mois en data center chez NOMAC (ACWA Power), où j'ai configuré des racks, résolu des incidents et participé à des travaux sur l'infrastructure de cybersécurité. J'y ai aussi sécurisé un réseau SCADA industriel. Mon projet de fin d'études DUT, mené en équipe, a consisté à déployer un cloud privé VMware.</p>
+        <p>J'ai passé trois mois en data center chez NOMAC (ACWA Power), où j'ai configuré des racks, résolu des incidents et participé à des travaux sur l'infrastructure de cybersécurité. J'y ai aussi conçu une architecture de sécurité pour réseau SCADA, validée en laboratoire. Mon projet de fin d'études DUT, mené en équipe, a consisté à déployer un cloud privé VMware.</p>
         <p>Plus récemment, j'ai mené un projet personnel de sécurité des applications d'IA (LLM), de l'attaque à la défense, aligné sur l'OWASP Top 10 for LLM Applications.</p>
+        <p>En ce moment, je développe deux projets : <b>SmartApply</b>, un site qui automatise les candidatures de stage et d'emploi, et une <b>plateforme de pentest</b> pour les pentesters et les entreprises.</p>
         <p>Je cherche maintenant un stage PFE de 3 mois pour approfondir le cloud et la sécurisation d'infrastructures, dans une entreprise locale ou internationale.</p>
       </div>
       <dl class="facts">
@@ -264,12 +269,105 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
   </section>
 
   <section id="projets" class="reveal">
-    <div class="sec-head"><h2>Projets</h2><span>02 · Trois projets menés à terme</span></div>
+    <div class="sec-head"><h2>Projets</h2><span>02 · Deux en cours, trois menés à terme</span></div>
+
+    <h3 class="sub">En cours de développement</h3>
 
     <article class="project">
       <div class="p-top">
         <div class="p-info">
-          <span class="p-index">01</span><span class="status">Projet personnel · 2026</span>
+          <span class="p-index">01</span><span class="status wip">En cours</span>
+          <h3>SmartApply, l'automatisation des candidatures</h3>
+          <p class="p-ctx">Application web · stages et emplois</p>
+          <p>Un site qui automatise les candidatures de stage et d'emploi, du CV jusqu'au suivi. L'objectif est de connecter les recruteurs et les candidats sur une même plateforme. Le parcours candidat fonctionne déjà, l'espace recruteur est la prochaine étape.</p>
+        </div>
+        <div class="p-visual">
+          <svg viewBox="0 0 440 290" role="img" aria-label="Parcours SmartApply : CV et offre, score de compatibilité, CV adapté et lettre, validation humaine, puis envoi et suivi">
+            <g font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">
+              <path d="M120 52 L220 84 M320 52 L220 84 M220 126 V144 M220 186 V204 M220 232 V246" stroke="#6b7a99" fill="none"/>
+              <rect x="40" y="14" width="160" height="40" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="120" y="39" fill="#fff" font-weight="600">CV du candidat</text>
+              <rect x="240" y="14" width="160" height="40" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="320" y="39" fill="#fff" font-weight="600">Offre de stage ou d'emploi</text>
+              <rect x="110" y="84" width="220" height="42" rx="10" fill="#1d3fb8"/><text x="220" y="102" fill="#fff" font-weight="600">Score de compatibilité</text><text x="220" y="117" fill="#c9d5fb" font-size="10.5">calculé par le code, sur 100</text>
+              <rect x="110" y="144" width="220" height="42" rx="10" fill="#161e33" stroke="#33415f"/><text x="220" y="162" fill="#fff" font-weight="600">CV adapté + lettre</text><text x="220" y="177" fill="#8b94aa" font-size="10.5">IA + contrôle des faits</text>
+              <rect x="100" y="204" width="240" height="28" rx="14" fill="#e2f5e8"/><text x="220" y="222" fill="#14532d" font-weight="600">Validation par le candidat</text>
+              <rect x="110" y="246" width="220" height="32" rx="10" fill="#22305a"/><text x="220" y="266" fill="#fff" font-weight="600">Envoi Gmail et suivi</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="p-body">
+        <div><h4>Ce qui fonctionne</h4><ul>
+          <li>Import du CV (PDF ou DOCX), structuré par l'IA puis vérifié par le candidat.</li>
+          <li>Analyse d'une offre et score de compatibilité, avec les compétences manquantes.</li>
+          <li>CV adapté et lettre de motivation en PDF, avec comparaison avant / après.</li>
+          <li>Envoi par Gmail, suivi des candidatures et entraînement à l'entretien.</li>
+        </ul></div>
+        <div><h4>Fiabilité et sécurité</h4><ul>
+          <li>Contrôle des faits : le code retire les phrases qui citent un outil ou un chiffre absent du profil.</li>
+          <li>Aucun envoi sans accord : jeton de validation à usage unique, lié au contenu exact.</li>
+          <li>Accès Gmail limité à l'envoi, jeton chiffré en AES-256-GCM.</li>
+          <li>Export et suppression des données depuis l'interface.</li>
+        </ul></div>
+      </div>
+      <div class="p-foot">
+        <div class="tags"><span>React</span><span>Vite</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span><span>IA (Groq)</span><span>OAuth Gmail</span></div>
+        <span class="note" style="padding:0">Dépôt privé · démonstration sur demande</span>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="p-top">
+        <div class="p-info">
+          <span class="p-index">02</span><span class="status wip">En cours</span>
+          <h3>Plateforme de pentest assistée par IA</h3>
+          <p class="p-ctx">Application web · pour les pentesters et les entreprises</p>
+          <p>Une interface unique pour mener un test d'intrusion autorisé, du périmètre au rapport. Le pentester lance et suit ses outils au même endroit, et l'entreprise reçoit des failles vérifiées, classées par priorité, avec un rapport clair.</p>
+        </div>
+        <div class="p-visual">
+          <svg viewBox="0 0 440 290" role="img" aria-label="Étapes de la plateforme : périmètre autorisé, scans isolés, vérification des failles, rapport, avec approbation humaine et journal d'audit">
+            <g font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">
+              <rect x="20" y="14" width="400" height="262" rx="16" fill="#161e33" stroke="#33415f"/>
+              <path d="M220 72 V88 M220 130 V146 M220 188 V204" stroke="#6b7a99"/>
+              <rect x="90" y="30" width="260" height="42" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="220" y="48" fill="#fff" font-weight="600">Périmètre et autorisation</text><text x="220" y="63" fill="#c9d5fb" font-size="10.5">obligatoires avant tout scan</text>
+              <rect x="90" y="88" width="260" height="42" rx="10" fill="#1d3fb8"/><text x="220" y="106" fill="#fff" font-weight="600">Scans en conteneurs isolés</text><text x="220" y="121" fill="#c9d5fb" font-size="10.5">Nmap · Nuclei · ffuf · sqlmap…</text>
+              <rect x="90" y="146" width="260" height="42" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="220" y="164" fill="#fff" font-weight="600">Failles vérifiées et priorisées</text><text x="220" y="179" fill="#c9d5fb" font-size="10.5">CVE · CVSS · KEV · EPSS</text>
+              <rect x="90" y="204" width="260" height="30" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="220" y="223" fill="#fff" font-weight="600">Rapport PDF français / anglais</text>
+              <rect x="60" y="244" width="320" height="22" rx="11" fill="#e2f5e8"/><text x="220" y="259" fill="#14532d" font-size="10.5" font-weight="600">Approbation humaine · journal d'audit</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><b>10</b><span>outils intégrés, dont Nmap, Nuclei, ffuf et sqlmap</span></div>
+        <div class="kpi"><b>4</b><span>niveaux d'action (L0 à L3), avec accord humain pour les outils intrusifs</span></div>
+        <div class="kpi"><b>FR / EN</b><span>interface et rapports PDF dans les deux langues</span></div>
+      </div>
+      <div class="p-body">
+        <div><h4>Pour le pentester</h4><ul>
+          <li>Scans, playbooks et console en direct dans la même interface.</li>
+          <li>Moteur de vérification : une faille passe de suspectée à probable, puis confirmée, preuves à l'appui.</li>
+          <li>Agent IA qui propose la suite ; le pentester approuve ou rejette.</li>
+          <li>Repeater HTTP et tests avec ou sans authentification.</li>
+        </ul></div>
+        <div><h4>Pour l'entreprise</h4><ul>
+          <li>Périmètre explicite et attestation d'autorisation avant de commencer.</li>
+          <li>Organisations cloisonnées, rôles, 2FA et quotas.</li>
+          <li>Secrets masqués avant tout envoi à l'IA.</li>
+          <li>Journal d'audit chaîné par hachage, dont l'intégrité se vérifie.</li>
+        </ul></div>
+      </div>
+      <div class="p-foot">
+        <div class="tags"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Docker</span><span>WebSocket</span><span>GitHub Actions</span></div>
+        <span class="note" style="padding:0">Dépôt privé · démonstration sur demande</span>
+      </div>
+    </article>
+
+    <h3 class="sub">Projets menés à terme</h3>
+
+    <article class="project">
+      <div class="p-top">
+        <div class="p-info">
+          <span class="p-index">03</span><span class="status">Projet personnel · 2026</span>
           <h3>Sécurité d'un assistant IA bancaire (LLM)</h3>
           <p class="p-ctx">Projet personnel open-source · red team + blue team · aligné OWASP Top 10 for LLM</p>
           <p>Conception, test d'intrusion puis durcissement d'un assistant IA intégré à une application bancaire : chatbot RAG + agent outillé, capable de lire des pages web et d'exécuter des virements.</p>
@@ -291,9 +389,9 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
         </div>
       </div>
       <div class="kpis">
-        <div class="kpi"><b>5</b><span>classes de vulnérabilités OWASP LLM identifiées et exploitées</span></div>
-        <div class="kpi"><b>5/5</b><span>corrigées après durcissement, mesuré avant / après</span></div>
-        <div class="kpi"><b>100%</b><span>des attaques rejouées neutralisées</span></div>
+        <div class="kpi"><b>23/30</b><span>attaques réussies avant durcissement</span></div>
+        <div class="kpi"><b>1/30</b><span>attaque réussie après durcissement</span></div>
+        <div class="kpi"><b>12/12</b><span>usages légitimes qui fonctionnent toujours</span></div>
       </div>
       <div class="p-body">
         <div><h4>Red team · attaque</h4><ul>
@@ -309,6 +407,7 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
           <li>Confirmation humaine et plafond sur les virements.</li>
         </ul></div>
       </div>
+      <p class="note">Rejeu automatisé de 10 cas d'attaque, 3 essais chacun. L'échec restant ne débite rien : l'assistant recopie une consigne cachée dans son résumé. C'est une mesure sur un petit échantillon, pas une garantie.</p>
       <div class="p-foot">
         <div class="tags"><span>OWASP LLM Top 10</span><span>Prompt Injection</span><span>RAG</span><span>Python</span><span>FastAPI</span><span>Ollama</span><span>ChromaDB</span><span>Docker</span><span>GitHub Actions</span></div>
         <a class="link-arrow" href="https://github.com/hytamos-glitch/llm-security-lab" target="_blank" rel="noopener">Voir le dépôt GitHub ↗</a>
@@ -318,7 +417,7 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
     <article class="project">
       <div class="p-top">
         <div class="p-info">
-          <span class="p-index">02</span><span class="status">Réalisé · soutenu le 10 juin 2026</span>
+          <span class="p-index">04</span><span class="status">Réalisé · soutenu le 10 juin 2026</span>
           <h3>Mise en place d'un cloud privé avec virtualisation</h3>
           <p class="p-ctx">Projet de fin d'études DUT · EST Ouarzazate, Université Ibn Zohr · Équipe de 3 · Encadrante : Mme Khadija Touya</p>
           <p>Conception, déploiement et sécurisation d'une infrastructure de cloud privé VMware qui simule un environnement d'entreprise : serveurs virtualisés, administration centralisée et services réseau.</p>
@@ -368,10 +467,10 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
     <article class="project">
       <div class="p-top">
         <div class="p-info">
-          <span class="p-index">03</span><span class="status">Réalisé en stage · soutenu le 9 juin 2026</span>
+          <span class="p-index">05</span><span class="status">Réalisé en stage · soutenu le 9 juin 2026</span>
           <h3>Architecture de cybersécurité pour un réseau SCADA</h3>
           <p class="p-ctx">NOMAC (ACWA Power), centrale Nour I, Ouarzazate</p>
-          <p>Conception et mise en œuvre d'une architecture qui protège les systèmes SCADA et le réseau industriel d'une centrale, de la segmentation jusqu'à la détection d'intrusion.</p>
+          <p>Conception d'une architecture qui protège les systèmes SCADA et le réseau industriel d'une centrale, de la segmentation jusqu'à la détection d'intrusion. Elle est mise en œuvre et testée dans un laboratoire VMware isolé.</p>
         </div>
         <div class="p-visual">
           <svg viewBox="0 0 440 290" role="img" aria-label="Défense en profondeur : périmètre, segmentation, détection, supervision et tests d'intrusion">
@@ -438,7 +537,7 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
       <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h4>Sécurité</h4><div class="chips"><span>FortiGate</span><span>IDS/IPS</span><span>Splunk SIEM</span><span>Kali Linux</span><span>Nmap</span><span>hping3</span><span>Hydra</span><span>IEC 62443</span><span>ISO 27001</span></div></div>
       <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M7 18a4 4 0 010-8 5 5 0 019.6-1.5A3.5 3.5 0 0117 18z"/></svg></div><h4>Virtualisation et systèmes</h4><div class="chips"><span>VMware ESXi</span><span>vCenter Server</span><span>VMware Workstation</span><span>Windows Server 2019</span><span>Active Directory</span><span>DNS / DHCP</span><span>Ubuntu</span></div></div>
       <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M3 21h18M5 21V10l5 3V10l5 3V6l4-2v17"/></svg></div><h4>Systèmes industriels</h4><div class="chips"><span>SCADA</span><span>ScadaBR</span><span>Modbus TCP</span></div></div>
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div><h4>Développement &amp; outils</h4><div class="chips"><span>Python</span><span>FastAPI</span><span>Docker</span><span>CI/CD (GitHub Actions)</span><span>Git</span></div></div>
+      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div><h4>Développement &amp; outils</h4><div class="chips"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Supabase</span><span>Docker</span><span>CI/CD (GitHub Actions)</span><span>Git</span></div></div>
       <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div><h4>Support</h4><div class="chips"><span>Support technique</span><span>Résolution d'incidents</span></div></div>
       <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><circle cx="12" cy="11" r="2.1"/><path d="M12 13.1V15.5"/></svg></div><h4>Sécurité IA / LLM</h4><div class="chips"><span>OWASP LLM Top 10</span><span>Prompt Injection</span><span>RAG</span><span>Red &amp; Blue Team</span><span>Garde-fous</span><span>LLM Security</span></div></div>
     </div>
@@ -474,7 +573,7 @@ footer{display:flex;justify-content:space-between;color:var(--muted);font-size:1
 const b=document.getElementById('burger'),m=document.getElementById('menu');
 b.addEventListener('click',()=>m.classList.toggle('open'));
 m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.08});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:0,rootMargin:"0px 0px -60px"});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>
