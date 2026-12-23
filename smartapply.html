@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SmartApply – Haytam Touile</title>
+<meta name="description" content="Adapter son CV à chaque offre prend du temps, et beaucoup d'IA inventent. SmartApply fait gagner ce temps en restant fidèle à ce que la personne sait vraiment faire.">
+<meta name="theme-color" content="#08080d">
+<meta property="og:title" content="SmartApply – Haytam Touile"><meta property="og:description" content="Adapter son CV à chaque offre prend du temps, et beaucoup d'IA inventent. SmartApply fait gagner ce temps en restant fidèle à ce que la personne sait vraiment faire.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://hytamos-glitch.github.io/smartapply.html"><meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://hytamos-glitch.github.io/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hytamos-glitch.github.io/smartapply.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308080d'/%3E%3Cpath d='M16 12h9v16h14V12h9v40h-9V36H25v16h-9z' fill='%23ff2a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>.stage canvas,.steps,.burger{display:none}.fallback{display:block}</style></noscript>
+</head>
+<body class="fiche">
+<nav id="nav"><div class="bar">
+  <a class="logo" href="index.html#top">HAYTAM</a>
+  <div class="menu" id="menu"><a href="index.html#projets">Tous les projets</a><a href="index.html#competences">Compétences</a><a href="index.html#apropos">À propos</a><a href="index.html#contact">Contact</a></div>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></nav>
+<header class="ph-hero c-smartapply"><img src="assets/img/smartapply.jpg" alt="" style="object-position:50% 0">
+  <div><p class="num">Projet 4 sur 5 · En développement</p><h1>Candidater sans mentir</h1><p class="lead">Adapter son CV à chaque offre prend du temps, et beaucoup d'IA inventent. SmartApply fait gagner ce temps en restant fidèle à ce que la personne sait vraiment faire.</p>
+  <div class="cta"><a class="btn btn-w" href="#video">▶ La vidéo</a><a class="btn btn-g" href="#compris">Ce que j'ai compris</a></div></div></header>
+<main>
+<section class="valeur" aria-label="La valeur du projet"><div class="trio"><div><h2>Le problème</h2><p>Une IA qui rédige un CV peut ajouter une compétence que la personne n'a pas. Le candidat risque alors sa crédibilité devant l'entreprise.</p></div><div><h2>Ce que j'ai fait</h2><p>Je développe un site qui lit le CV, le compare à une offre, puis prépare un CV adapté et une lettre. Le candidat relit et valide chaque étape.</p></div><div><h2>Le résultat</h2><p>Le parcours complet fonctionne, du CV jusqu'au suivi des candidatures, avec un espace pour les entreprises. L'ouverture au public est en préparation.</p></div></div>
+  <ul class="bign"><li><b>6</b><span>critères dans le score</span></li><li><b>4</b><span>modèles de CV</span></li><li><b>0</b><span>envoi sans accord</span></li></ul></section>
+<section id="video"><h2 class="big">La vidéo</h2><div class="vid"><img src="assets/img/smartapply.jpg" alt="" loading="lazy"><p class="soon"><b>Vidéo en préparation</b><span>Le projet expliqué en moins d'une minute</span></p></div></section>
+
+<section id="compris"><h2 class="big">Ce que j'ai compris</h2><div class="lec"><div><h3>L'IA rédige, le code décide</h3><p>Le score de compatibilité est calculé par le code, jamais par l'IA. Chaque point renvoie à une preuve dans le profil, donc le candidat peut comprendre et vérifier.</p></div><div><h3>Un PDF ne se lit pas comme une page</h3><p>Un bug envoyait toutes les puces d'un CV à la fin. L'ordre interne d'un PDF n'est pas celui que l'œil voit : il a fallu relire le texte selon sa position.</p></div><div><h3>La confiance vient du contrôle</h3><p>Le site signale ce qui n'est pas dans le CV d'origine, et rien ne part sans validation. J'ai compris qu'une bonne IA doit aussi savoir s'arrêter.</p></div></div><p class="lim"><b>Les limites, et la suite.</b> Le score aide à se situer, il ne garantit pas une réponse. Les écrans montrés utilisent un candidat fictif.</p></section>
+<section id="technique"><h2 class="mini">Pour les curieux</h2><p class="ctx">Projet personnel · application web en développement</p><div class="tags"><span>React</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span><span>IA (Groq)</span></div>
+  <details><summary>Détails techniques</summary><ul><li>Import du CV (PDF ou DOCX), structuré par l'IA puis vérifié par le candidat.</li><li>Score de compatibilité calculé par le code, avec les compétences manquantes.</li><li>CV adapté et lettre en PDF ; le code retire les phrases qui citent un outil ou un chiffre absent du profil.</li><li>Jeton de validation à usage unique ; accès Gmail limité à l'envoi, jeton chiffré en AES-256-GCM.</li><li>Export et suppression des données depuis l'interface.</li></ul></details></section>
+<a class="next c-pentest" href="pentest.html"><small>Projet suivant</small><b>Plateforme de pentest</b><span>→</span></a>
+</main>
+<footer>© 2026 Haytam Touile · <a href="index.html#contact">Me contacter</a></footer>
+<script src="assets/site.js" defer></script>
+</body></html>

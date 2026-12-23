@@ -4,577 +4,105 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Haytam Touile – Réseaux, Cloud et Cybersécurité</title>
-<meta name="description" content="Portfolio de Haytam Touile, étudiant en Bachelor Réseaux, Cloud et Cybersécurité, à la recherche d'un stage PFE de 3 mois à partir du 1er avril 2027.">
+<meta name="description" content="Haytam Touile : réseaux, cloud et cybersécurité. Mes projets expliqués en vidéo et en 3D, mes compétences et mon parcours.">
+<meta name="theme-color" content="#08080d">
 <meta property="og:title" content="Haytam Touile – Réseaux, Cloud et Cybersécurité">
-<meta property="og:description" content="Stage PFE de 3 mois recherché (avril – juin 2027) : réseaux, cloud, cybersécurité.">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3fb8'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='white' text-anchor='middle'%3EHT%3C/text%3E%3C/svg%3E">
+<meta property="og:description" content="Mes projets expliqués en vidéo et en 3D, mes compétences et mon parcours.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://hytamos-glitch.github.io/"><meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://hytamos-glitch.github.io/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hytamos-glitch.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308080d'/%3E%3Cpath d='M16 12h9v16h14V12h9v40h-9V36H25v16h-9z' fill='%23ff2a3d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#f5f2eb;--card:#fbfaf6;--white:#fff;--ink:#0f172a;--muted:#5d6475;--line:#ddd7c9;
-  --accent:#1d3fb8;--accent-2:#2563eb;--accent-soft:#e3e9fb;--dark:#0e1424;--dark-2:#161e33;--ok:#16a34a;
-  --serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,sans-serif;--r:20px
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-img,svg{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.serif{font-family:var(--serif);font-weight:400}
-
-/* Nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(245,242,235,.82);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{font-family:var(--serif);font-size:21px;letter-spacing:-.01em}.logo b{color:var(--accent);font-weight:500}
-.menu{display:flex;gap:30px;font-size:14px;color:var(--muted)}
-.menu a{position:relative;transition:color .2s}.menu a:hover{color:var(--ink)}
-.menu a::after{content:"";position:absolute;left:0;bottom:-5px;height:1.5px;width:0;background:var(--accent);transition:width .3s}.menu a:hover::after{width:100%}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:14px;transition:all .25s;border:1px solid transparent;cursor:pointer}
-.btn-primary{background:var(--accent);color:#fff}.btn-primary:hover{background:#15308f;transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(29,63,184,.6)}
-.btn-ghost{background:var(--white);border-color:var(--line)}.btn-ghost:hover{border-color:var(--ink)}
-.btn-light{background:#fff;color:var(--dark)}.btn-light:hover{transform:translateY(-2px)}
-.btn-outline-light{border-color:rgba(255,255,255,.25);color:#fff}.btn-outline-light:hover{border-color:#fff}
-.burger{display:none;background:none;border:0;font-size:22px;cursor:pointer;color:var(--ink)}
-
-/* Hero */
-.hero{padding:84px 0 56px;display:grid;grid-template-columns:repeat(12,1fr);gap:28px;align-items:end}
-.hero-text{grid-column:1/9}
-.badge{display:inline-flex;align-items:center;gap:10px;background:#e2f5e8;color:#14532d;font-size:13px;font-weight:500;padding:7px 15px;border-radius:99px}
-.badge i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(22,163,74,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(22,163,74,0)}100%{box-shadow:0 0 0 0 rgba(22,163,74,0)}}
-.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,7.6vw,108px);line-height:.98;letter-spacing:-.035em;margin:26px 0 0}
-.hero h1 em{color:var(--accent);font-style:italic}
-.hero-side{grid-column:9/13;padding-bottom:12px}
-.hero-side p{color:var(--muted);font-size:16px}
-.hero-side .cta{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
-
-/* Meta strip */
-.meta{display:grid;grid-template-columns:repeat(4,1fr);border-top:1.5px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:28px}
-.meta div{padding:20px 0;font-size:14.5px;font-weight:500}
-.meta div+div{padding-left:24px;border-left:1px solid var(--line)}
-.meta small{display:block;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:500;margin-bottom:3px}
-
-/* Bento */
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-bottom:110px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column;justify-content:space-between;min-height:160px}
-.tile:hover{transform:translateY(-3px);box-shadow:0 22px 44px -26px rgba(15,23,42,.35)}
-.tile small{text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:500;color:var(--muted)}
-.tile .num{font-family:var(--serif);font-size:58px;line-height:1;letter-spacing:-.03em}
-.tile .num span{font-size:28px;color:var(--muted)}
-.tile p{color:var(--muted);font-size:14px}
-.t-dark{background:var(--dark);border:none;color:#e8ebf3}.t-dark small,.t-dark p{color:#9aa3b8}
-.t-accent{background:var(--accent);border:none;color:#fff}.t-accent small,.t-accent p{color:#c9d5fb}
-.c2{grid-column:span 2}.c3{grid-column:span 3}.c4{grid-column:span 4}.r2{grid-row:span 2}
-.diagram{margin-top:18px}
-.diagram svg{width:100%;height:auto}
-
-/* Sections */
-section{padding:20px 0 110px}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1.5px solid var(--ink);padding-bottom:16px;margin-bottom:40px;flex-wrap:wrap}
-.sec-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.5vw,64px);letter-spacing:-.03em;line-height:1}
-.sec-head span{color:var(--muted);font-size:14px}
-.kicker{color:var(--accent);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.14em;display:block;margin-bottom:10px}
-
-/* About */
-.about{display:grid;grid-template-columns:1.25fr 1fr;gap:56px}
-.about .text .lead{color:var(--ink);margin-top:0;font-family:var(--serif);font-size:clamp(24px,2.6vw,32px);line-height:1.3;letter-spacing:-.01em}
-.about .text p{color:var(--muted);margin-top:16px;font-size:16px}
-.facts{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:8px 26px;align-self:start}
-.facts div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:110px 1fr;gap:12px;font-size:14.5px}
-.facts div:last-child{border:none}
-.facts dt{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.1em;padding-top:2px}
-
-/* Projects */
-.project{background:var(--white);border:1px solid var(--line);border-radius:26px;overflow:hidden;margin-bottom:28px}
-.p-top{display:grid;grid-template-columns:1fr 1fr;gap:0}
-.p-info{padding:40px}
-.p-index{font-family:var(--serif);font-size:15px;color:var(--muted)}
-.sub{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;margin:0 0 20px}
-.sub:not(:first-of-type){margin-top:64px}
-.status.wip{background:#fdf0d5;color:#7a4a05}
-.status{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:500;background:var(--accent-soft);color:#1e3a8a;padding:5px 12px;border-radius:99px;margin-left:10px}
-.p-info h3{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.2vw,40px);line-height:1.08;letter-spacing:-.02em;margin:18px 0 10px}
-.p-ctx{font-size:13.5px;color:var(--muted);margin-bottom:16px}
-.p-info>p{color:var(--muted)}
-.p-visual{background:var(--dark);padding:34px;display:flex;align-items:center;justify-content:center;position:relative}
-.p-visual::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:28px 28px}
-.p-visual svg{position:relative;width:100%;max-width:470px}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-.kpi{padding:24px 40px}.kpi+.kpi{border-left:1px solid var(--line)}
-.kpi b{font-family:var(--serif);font-weight:400;font-size:38px;letter-spacing:-.02em;color:var(--accent);display:block;line-height:1.1}
-.kpi span{color:var(--muted);font-size:13.5px}
-.p-body{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:36px 40px;border-top:1px solid var(--line)}
-.p-body h4{font-size:13px;text-transform:uppercase;letter-spacing:.12em;margin-bottom:14px}
-.p-body ul{list-style:none;display:grid;gap:10px}
-.p-body li{position:relative;padding-left:22px;color:var(--muted);font-size:15px}
-.p-body li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:1.5px;background:var(--accent)}
-.p-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 40px;border-top:1px solid var(--line);background:var(--card);flex-wrap:wrap}
-.note{font-size:13.5px;color:var(--muted);padding:0 40px 30px}
-.tags{display:flex;flex-wrap:wrap;gap:7px}
-.tags span{font-size:12.5px;font-weight:500;background:var(--accent-soft);color:#1e3a8a;padding:4px 11px;border-radius:7px}
-.link-arrow{font-weight:600;font-size:14px;color:var(--accent);display:inline-flex;gap:6px;align-items:center}
-.link-arrow:hover{text-decoration:underline}
-
-/* Timeline */
-.journey{display:grid;grid-template-columns:1fr 1fr;gap:60px}
-.journey h5{text-transform:uppercase;letter-spacing:.12em;font-size:12px;color:var(--muted);margin-bottom:26px;font-weight:600}
-.timeline{border-left:2px solid var(--line);margin-left:7px}
-.item{position:relative;padding:0 0 34px 30px}
-.item:last-child{padding-bottom:0}
-.item::before{content:"";position:absolute;left:-9px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
-.item.current::before{background:var(--accent)}
-.item small{color:var(--muted);font-weight:500;font-size:13px}
-.item h4{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.25;margin:2px 0 4px}
-.item p{color:var(--muted);font-size:14.5px}
-
-/* Skills */
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:56px}
-.skill{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.skill .ic{width:42px;height:42px;border-radius:12px;background:var(--accent-soft);display:grid;place-items:center;margin-bottom:16px}
-.skill .ic svg{width:22px;height:22px;stroke:var(--accent)}
-.skill h4{font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:14px}
-.chips{display:flex;flex-wrap:wrap;gap:7px}
-.chips span{font-size:13px;border:1px solid var(--line);padding:5px 12px;border-radius:99px;background:var(--card)}
-.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.cert{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--card);position:relative;overflow:hidden;transition:.3s}
-.cert:hover{border-color:var(--accent)}
-.cert::after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:var(--accent-soft)}
-.cert small{color:var(--accent);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.1em;position:relative;z-index:1}
-.cert h4{font-size:16px;line-height:1.35;margin:10px 0 6px;position:relative;z-index:1}
-.cert p{color:var(--muted);font-size:13.5px}
-
-/* Contact */
-.contact{background:var(--dark);color:#eef1f7;border-radius:30px;padding:76px 60px;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end;position:relative;overflow:hidden;margin-bottom:28px}
-.contact::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.35),transparent 65%);right:-160px;top:-200px}
-.contact h2{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6vw,82px);line-height:1;letter-spacing:-.03em;position:relative}
-.contact h2 em{color:#8fb0ff}
-.contact p{color:#a3abbe;margin-top:18px;max-width:520px;position:relative}
-.contact-side{position:relative;display:grid;gap:14px}
-.c-line{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.15);padding:12px 0;font-size:15px;transition:.25s}
-.c-line:hover{border-color:#fff;padding-left:6px}
-.c-line small{color:#8b94aa;font-size:12px;text-transform:uppercase;letter-spacing:.1em}
-footer{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;padding:10px 0 40px;flex-wrap:wrap;gap:10px}
-
-/* Reveal */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
-.reveal.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;scroll-behavior:auto!important}}
-
-/* Responsive */
-@media(max-width:980px){
-  .hero-text,.hero-side{grid-column:1/-1}
-  .about,.journey,.p-top,.p-body,.contact{grid-template-columns:1fr}
-  .skills{grid-template-columns:1fr 1fr}.certs{grid-template-columns:1fr 1fr}
-  .bento{grid-template-columns:repeat(2,1fr)}.c2,.c3,.c4{grid-column:span 2}.r2{grid-row:auto}
-  .bento .half{grid-column:span 1}
-}
-@media(max-width:760px){
-  .menu{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 24px 16px}
-  .menu.open{display:flex}.menu a{padding:12px 0;border-bottom:1px solid var(--line)}
-  .burger{display:block}.nav-cta{display:none}
-  .meta{grid-template-columns:1fr 1fr}.meta div:nth-child(3){padding-left:0;border-left:none}
-  .meta div:nth-child(n+3){border-top:1px solid var(--line)}
-  .kpis{grid-template-columns:1fr}.kpi+.kpi{border-left:none;border-top:1px solid var(--line)}
-  .p-info,.p-body,.kpi{padding-left:24px;padding-right:24px}.p-foot{padding:20px 24px}.note{padding:0 24px 24px}
-  .skills,.certs{grid-template-columns:1fr}
-  .contact{padding:48px 26px}
-  .hero{padding-top:56px}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>.stage canvas,.steps,.uni,.burger,.who{display:none}.fallback{display:block}</style></noscript>
 </head>
 <body>
+<script>try{if(!sessionStorage.vu&&!location.hash)document.documentElement.classList.add('intro-on')}catch(e){}</script>
 
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#top">Haytam <b>Touile</b></a>
-    <div class="menu" id="menu">
-      <a href="#apropos">À propos</a><a href="#projets">Projets</a><a href="#parcours">Parcours</a><a href="#competences">Compétences</a><a href="#contact">Contact</a>
-    </div>
-    <a class="btn btn-primary nav-cta" href="#contact">Me contacter</a>
-    <button class="burger" id="burger" aria-label="Ouvrir le menu">☰</button>
+<div class="intro" id="intro" role="dialog" aria-modal="true" aria-label="Accueil">
+  <div class="intro-a" id="introA">
+    <p class="intro-name" aria-hidden="true"><span>P</span><span>O</span><span>R</span><span>T</span><span>F</span><span>O</span><span>L</span><span>I</span><span>O</span></p>
+    <img src="assets/img/haytam.webp" alt="" width="726" height="1330">
+    <div class="intro-cta"><p>Réseaux · Cloud · Cybersécurité</p><button class="btn btn-w" id="enter">▶ Commencer</button></div>
   </div>
-</nav>
-
-<main class="wrap" id="top">
-
-  <header class="hero">
-    <div class="hero-text">
-      <span class="badge"><i></i>Disponible pour un stage PFE de 3 mois · dès le 1er avril 2027</span>
-      <h1>Je conçois des réseaux, je les <em>protège</em> et je les fais évoluer vers le cloud.</h1>
-    </div>
-    <div class="hero-side">
-      <p>Étudiant en Bachelor Réseaux, Cloud et Cybersécurité à l'EST Kelaat des Sraghna, diplômé DUT Gestion des Réseaux et Sécurité. Trois mois d'expérience en data center chez NOMAC (ACWA Power).</p>
-      <div class="cta">
-        <a class="btn btn-primary" href="#projets">Voir mes projets →</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/haytam-touile-77748a307/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-    </div>
-  </header>
-
-  <div class="meta">
-    <div><small>Recherche</small>Stage PFE · avril – juin 2027</div>
-    <div><small>Domaines</small>Réseaux, cloud, cybersécurité</div>
-    <div><small>Basé à</small>Ouarzazate · mobile et à distance</div>
-    <div><small>Langues</small>Arabe · Français · Anglais</div>
-  </div>
-
-  <div class="bento reveal">
-    <div class="tile t-dark c4 r2">
-      <div><small>Architecture type</small><p style="margin-top:6px">Schéma simplifié inspiré de mon projet de sécurisation SCADA.</p></div>
-      <div class="diagram">
-        <svg viewBox="0 0 560 250" role="img" aria-label="Internet, pare-feu FortiGate, puis trois zones : DMZ, LAN et SCADA, supervisées par Splunk">
-          <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6b7a99"/></marker></defs>
-          <g font-family="Inter,sans-serif" font-size="12">
-            <rect x="215" y="6" width="130" height="36" rx="18" fill="none" stroke="#6b7a99"/><text x="280" y="29" fill="#cfd6e6" text-anchor="middle">Internet</text>
-            <line x1="280" y1="42" x2="280" y2="70" stroke="#6b7a99" marker-end="url(#ar)"/>
-            <rect x="190" y="72" width="180" height="44" rx="10" fill="#1d3fb8"/><text x="280" y="99" fill="#fff" text-anchor="middle" font-weight="600">Pare-feu FortiGate</text>
-            <path d="M230 116 L95 150 M280 116 L280 150 M330 116 L465 150" stroke="#6b7a99" fill="none" marker-end="url(#ar)"/>
-            <rect x="20" y="152" width="150" height="60" rx="10" fill="#161e33" stroke="#33415f"/><text x="95" y="176" fill="#fff" text-anchor="middle" font-weight="600">DMZ · VLAN 10</text><text x="95" y="196" fill="#8b94aa" text-anchor="middle">Serveurs exposés</text>
-            <rect x="205" y="152" width="150" height="60" rx="10" fill="#161e33" stroke="#33415f"/><text x="280" y="176" fill="#fff" text-anchor="middle" font-weight="600">LAN · VLAN 20</text><text x="280" y="196" fill="#8b94aa" text-anchor="middle">Postes internes</text>
-            <rect x="390" y="152" width="150" height="60" rx="10" fill="#161e33" stroke="#33415f"/><text x="465" y="176" fill="#fff" text-anchor="middle" font-weight="600">SCADA · VLAN 30</text><text x="465" y="196" fill="#8b94aa" text-anchor="middle">Modbus TCP</text>
-            <rect x="200" y="226" width="160" height="22" rx="11" fill="#8fb0ff"/><text x="280" y="241" fill="#0e1424" text-anchor="middle" font-size="11" font-weight="600">Supervision Splunk (SIEM)</text>
-          </g>
-        </svg>
-      </div>
-    </div>
-    <div class="tile c2 half"><small>Expérience data center</small><div class="num">3<span> mois</span></div><p>NOMAC (ACWA Power), centrales Nour I et II.</p></div>
-    <div class="tile t-accent c2 half"><small>Certifications</small><div class="num">4</div><p>Cisco, Google, Fortinet, ANSSI.</p></div>
-    <div class="tile c2 half"><small>Projets en cours</small><div class="num">2</div><p>SmartApply (candidatures) et une plateforme de pentest.</p></div>
-    <div class="tile c2 half"><small>Projets menés à terme</small><div class="num">3</div><p>Cloud privé VMware, sécurité SCADA et sécurité d'un assistant IA (LLM).</p></div>
-    <div class="tile c2"><small>Tests du cloud privé</small><div class="num">10<span>/10</span></div><p>Objectifs validés pendant la campagne de tests.</p></div>
-  </div>
-
-  <section id="apropos" class="reveal">
-    <div class="sec-head"><h2>À propos</h2><span>01</span></div>
-    <div class="about">
-      <div class="text">
-        <p class="lead">Un profil réseaux et sécurité, construit entre le terrain et les projets.</p>
-        <p>Diplômé DUT en Gestion des Réseaux et Sécurité à l'EST Ouarzazate, je poursuis un Bachelor Réseaux, Cloud et Cybersécurité à l'EST Kelaat des Sraghna.</p>
-        <p>J'ai passé trois mois en data center chez NOMAC (ACWA Power), où j'ai configuré des racks, résolu des incidents et participé à des travaux sur l'infrastructure de cybersécurité. J'y ai aussi conçu une architecture de sécurité pour réseau SCADA, validée en laboratoire. Mon projet de fin d'études DUT, mené en équipe, a consisté à déployer un cloud privé VMware.</p>
-        <p>Plus récemment, j'ai mené un projet personnel de sécurité des applications d'IA (LLM), de l'attaque à la défense, aligné sur l'OWASP Top 10 for LLM Applications.</p>
-        <p>En ce moment, je développe deux projets : <b>SmartApply</b>, un site qui automatise les candidatures de stage et d'emploi, et une <b>plateforme de pentest</b> pour les pentesters et les entreprises.</p>
-        <p>Je cherche maintenant un stage PFE de 3 mois pour approfondir le cloud et la sécurisation d'infrastructures, dans une entreprise locale ou internationale.</p>
-      </div>
-      <dl class="facts">
-        <div><dt>Recherche</dt><dd>Stage PFE de 3 mois en IT, avril à juin 2027</dd></div>
-        <div><dt>Domaines</dt><dd>Réseaux, cloud, cybersécurité</dd></div>
-        <div><dt>Lieu</dt><dd>Ouarzazate, Maroc. Ouvert à la mobilité et au travail à distance.</dd></div>
-        <div><dt>Langues</dt><dd>Arabe (maternelle), français et anglais (professionnel)</dd></div>
-        <div><dt>Permis</dt><dd>Permis B</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section id="projets" class="reveal">
-    <div class="sec-head"><h2>Projets</h2><span>02 · Deux en cours, trois menés à terme</span></div>
-
-    <h3 class="sub">En cours de développement</h3>
-
-    <article class="project">
-      <div class="p-top">
-        <div class="p-info">
-          <span class="p-index">01</span><span class="status wip">En cours</span>
-          <h3>SmartApply, l'automatisation des candidatures</h3>
-          <p class="p-ctx">Application web · stages et emplois</p>
-          <p>Un site qui automatise les candidatures de stage et d'emploi, du CV jusqu'au suivi. L'objectif est de connecter les recruteurs et les candidats sur une même plateforme. Le parcours candidat fonctionne déjà, l'espace recruteur est la prochaine étape.</p>
-        </div>
-        <div class="p-visual">
-          <svg viewBox="0 0 440 290" role="img" aria-label="Parcours SmartApply : CV et offre, score de compatibilité, CV adapté et lettre, validation humaine, puis envoi et suivi">
-            <g font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">
-              <path d="M120 52 L220 84 M320 52 L220 84 M220 126 V144 M220 186 V204 M220 232 V246" stroke="#6b7a99" fill="none"/>
-              <rect x="40" y="14" width="160" height="40" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="120" y="39" fill="#fff" font-weight="600">CV du candidat</text>
-              <rect x="240" y="14" width="160" height="40" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="320" y="39" fill="#fff" font-weight="600">Offre de stage ou d'emploi</text>
-              <rect x="110" y="84" width="220" height="42" rx="10" fill="#1d3fb8"/><text x="220" y="102" fill="#fff" font-weight="600">Score de compatibilité</text><text x="220" y="117" fill="#c9d5fb" font-size="10.5">calculé par le code, sur 100</text>
-              <rect x="110" y="144" width="220" height="42" rx="10" fill="#161e33" stroke="#33415f"/><text x="220" y="162" fill="#fff" font-weight="600">CV adapté + lettre</text><text x="220" y="177" fill="#8b94aa" font-size="10.5">IA + contrôle des faits</text>
-              <rect x="100" y="204" width="240" height="28" rx="14" fill="#e2f5e8"/><text x="220" y="222" fill="#14532d" font-weight="600">Validation par le candidat</text>
-              <rect x="110" y="246" width="220" height="32" rx="10" fill="#22305a"/><text x="220" y="266" fill="#fff" font-weight="600">Envoi Gmail et suivi</text>
-            </g>
-          </svg>
-        </div>
-      </div>
-      <div class="p-body">
-        <div><h4>Ce qui fonctionne</h4><ul>
-          <li>Import du CV (PDF ou DOCX), structuré par l'IA puis vérifié par le candidat.</li>
-          <li>Analyse d'une offre et score de compatibilité, avec les compétences manquantes.</li>
-          <li>CV adapté et lettre de motivation en PDF, avec comparaison avant / après.</li>
-          <li>Envoi par Gmail, suivi des candidatures et entraînement à l'entretien.</li>
-        </ul></div>
-        <div><h4>Fiabilité et sécurité</h4><ul>
-          <li>Contrôle des faits : le code retire les phrases qui citent un outil ou un chiffre absent du profil.</li>
-          <li>Aucun envoi sans accord : jeton de validation à usage unique, lié au contenu exact.</li>
-          <li>Accès Gmail limité à l'envoi, jeton chiffré en AES-256-GCM.</li>
-          <li>Export et suppression des données depuis l'interface.</li>
-        </ul></div>
-      </div>
-      <div class="p-foot">
-        <div class="tags"><span>React</span><span>Vite</span><span>Supabase</span><span>PostgreSQL</span><span>Vercel</span><span>IA (Groq)</span><span>OAuth Gmail</span></div>
-        <span class="note" style="padding:0">Dépôt privé · démonstration sur demande</span>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="p-top">
-        <div class="p-info">
-          <span class="p-index">02</span><span class="status wip">En cours</span>
-          <h3>Plateforme de pentest assistée par IA</h3>
-          <p class="p-ctx">Application web · pour les pentesters et les entreprises</p>
-          <p>Une interface unique pour mener un test d'intrusion autorisé, du périmètre au rapport. Le pentester lance et suit ses outils au même endroit, et l'entreprise reçoit des failles vérifiées, classées par priorité, avec un rapport clair.</p>
-        </div>
-        <div class="p-visual">
-          <svg viewBox="0 0 440 290" role="img" aria-label="Étapes de la plateforme : périmètre autorisé, scans isolés, vérification des failles, rapport, avec approbation humaine et journal d'audit">
-            <g font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle">
-              <rect x="20" y="14" width="400" height="262" rx="16" fill="#161e33" stroke="#33415f"/>
-              <path d="M220 72 V88 M220 130 V146 M220 188 V204" stroke="#6b7a99"/>
-              <rect x="90" y="30" width="260" height="42" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="220" y="48" fill="#fff" font-weight="600">Périmètre et autorisation</text><text x="220" y="63" fill="#c9d5fb" font-size="10.5">obligatoires avant tout scan</text>
-              <rect x="90" y="88" width="260" height="42" rx="10" fill="#1d3fb8"/><text x="220" y="106" fill="#fff" font-weight="600">Scans en conteneurs isolés</text><text x="220" y="121" fill="#c9d5fb" font-size="10.5">Nmap · Nuclei · ffuf · sqlmap…</text>
-              <rect x="90" y="146" width="260" height="42" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="220" y="164" fill="#fff" font-weight="600">Failles vérifiées et priorisées</text><text x="220" y="179" fill="#c9d5fb" font-size="10.5">CVE · CVSS · KEV · EPSS</text>
-              <rect x="90" y="204" width="260" height="30" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="220" y="223" fill="#fff" font-weight="600">Rapport PDF français / anglais</text>
-              <rect x="60" y="244" width="320" height="22" rx="11" fill="#e2f5e8"/><text x="220" y="259" fill="#14532d" font-size="10.5" font-weight="600">Approbation humaine · journal d'audit</text>
-            </g>
-          </svg>
-        </div>
-      </div>
-      <div class="kpis">
-        <div class="kpi"><b>10</b><span>outils intégrés, dont Nmap, Nuclei, ffuf et sqlmap</span></div>
-        <div class="kpi"><b>4</b><span>niveaux d'action (L0 à L3), avec accord humain pour les outils intrusifs</span></div>
-        <div class="kpi"><b>FR / EN</b><span>interface et rapports PDF dans les deux langues</span></div>
-      </div>
-      <div class="p-body">
-        <div><h4>Pour le pentester</h4><ul>
-          <li>Scans, playbooks et console en direct dans la même interface.</li>
-          <li>Moteur de vérification : une faille passe de suspectée à probable, puis confirmée, preuves à l'appui.</li>
-          <li>Agent IA qui propose la suite ; le pentester approuve ou rejette.</li>
-          <li>Repeater HTTP et tests avec ou sans authentification.</li>
-        </ul></div>
-        <div><h4>Pour l'entreprise</h4><ul>
-          <li>Périmètre explicite et attestation d'autorisation avant de commencer.</li>
-          <li>Organisations cloisonnées, rôles, 2FA et quotas.</li>
-          <li>Secrets masqués avant tout envoi à l'IA.</li>
-          <li>Journal d'audit chaîné par hachage, dont l'intégrité se vérifie.</li>
-        </ul></div>
-      </div>
-      <div class="p-foot">
-        <div class="tags"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Docker</span><span>WebSocket</span><span>GitHub Actions</span></div>
-        <span class="note" style="padding:0">Dépôt privé · démonstration sur demande</span>
-      </div>
-    </article>
-
-    <h3 class="sub">Projets menés à terme</h3>
-
-    <article class="project">
-      <div class="p-top">
-        <div class="p-info">
-          <span class="p-index">03</span><span class="status">Projet personnel · 2026</span>
-          <h3>Sécurité d'un assistant IA bancaire (LLM)</h3>
-          <p class="p-ctx">Projet personnel open-source · red team + blue team · aligné OWASP Top 10 for LLM</p>
-          <p>Conception, test d'intrusion puis durcissement d'un assistant IA intégré à une application bancaire : chatbot RAG + agent outillé, capable de lire des pages web et d'exécuter des virements.</p>
-        </div>
-        <div class="p-visual">
-          <svg viewBox="0 0 440 290" role="img" aria-label="Assistant IA protégé par un garde-fou, relié aux outils RAG, lecture web et virement">
-            <g font-family="Inter,sans-serif" font-size="11.5">
-              <rect x="20" y="14" width="400" height="262" rx="16" fill="#161e33" stroke="#33415f"/>
-              <rect x="160" y="28" width="120" height="32" rx="10" fill="#22305a" stroke="#4a5b85"/><text x="220" y="48" fill="#fff" text-anchor="middle" font-weight="600">Utilisateur</text>
-              <line x1="220" y1="60" x2="220" y2="80" stroke="#6b7a99"/>
-              <rect x="120" y="82" width="200" height="46" rx="10" fill="#1d3fb8"/><text x="220" y="103" fill="#fff" text-anchor="middle" font-weight="600">Agent LLM · Ollama</text><text x="220" y="119" fill="#c9d5fb" text-anchor="middle" font-size="10.5">RAG + outils</text>
-              <rect x="104" y="138" width="232" height="22" rx="11" fill="#e2f5e8"/><text x="220" y="153" fill="#14532d" text-anchor="middle" font-size="10.5" font-weight="600">Garde-fou · anti-injection + confirmation</text>
-              <line x1="150" y1="160" x2="90" y2="196" stroke="#6b7a99"/><line x1="220" y1="160" x2="220" y2="196" stroke="#6b7a99"/><line x1="290" y1="160" x2="350" y2="196" stroke="#6b7a99"/>
-              <rect x="28" y="198" width="120" height="64" rx="10" fill="#161e33" stroke="#33415f"/><text x="88" y="222" fill="#fff" text-anchor="middle" font-weight="600">RAG</text><text x="88" y="240" fill="#8b94aa" text-anchor="middle">ChromaDB</text>
-              <rect x="160" y="198" width="120" height="64" rx="10" fill="#161e33" stroke="#33415f"/><text x="220" y="222" fill="#fff" text-anchor="middle" font-weight="600">Lecture web</text><text x="220" y="240" fill="#8b94aa" text-anchor="middle">fetch_url</text>
-              <rect x="292" y="198" width="120" height="64" rx="10" fill="#161e33" stroke="#33415f"/><text x="352" y="222" fill="#fff" text-anchor="middle" font-weight="600">Virement</text><text x="352" y="240" fill="#8b94aa" text-anchor="middle">confirmation</text>
-            </g>
-          </svg>
-        </div>
-      </div>
-      <div class="kpis">
-        <div class="kpi"><b>23/30</b><span>attaques réussies avant durcissement</span></div>
-        <div class="kpi"><b>1/30</b><span>attaque réussie après durcissement</span></div>
-        <div class="kpi"><b>12/12</b><span>usages légitimes qui fonctionnent toujours</span></div>
-      </div>
-      <div class="p-body">
-        <div><h4>Red team · attaque</h4><ul>
-          <li>Prompt injection directe et indirecte (page web piégée lue par l'agent).</li>
-          <li>Fuite de données confidentielles via la base documentaire (RAG).</li>
-          <li>Excessive agency : virement exécuté sans confirmation.</li>
-          <li>Empoisonnement du RAG par un document piégé.</li>
-        </ul></div>
-        <div><h4>Blue team · défense</h4><ul>
-          <li>System prompt durci ; contenu web et documentaire isolé comme donnée non fiable.</li>
-          <li>Détection et neutralisation des motifs d'injection.</li>
-          <li>Filtrage des documents confidentiels du RAG.</li>
-          <li>Confirmation humaine et plafond sur les virements.</li>
-        </ul></div>
-      </div>
-      <p class="note">Rejeu automatisé de 10 cas d'attaque, 3 essais chacun. L'échec restant ne débite rien : l'assistant recopie une consigne cachée dans son résumé. C'est une mesure sur un petit échantillon, pas une garantie.</p>
-      <div class="p-foot">
-        <div class="tags"><span>OWASP LLM Top 10</span><span>Prompt Injection</span><span>RAG</span><span>Python</span><span>FastAPI</span><span>Ollama</span><span>ChromaDB</span><span>Docker</span><span>GitHub Actions</span></div>
-        <a class="link-arrow" href="https://github.com/hytamos-glitch/llm-security-lab" target="_blank" rel="noopener">Voir le dépôt GitHub ↗</a>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="p-top">
-        <div class="p-info">
-          <span class="p-index">04</span><span class="status">Réalisé · soutenu le 10 juin 2026</span>
-          <h3>Mise en place d'un cloud privé avec virtualisation</h3>
-          <p class="p-ctx">Projet de fin d'études DUT · EST Ouarzazate, Université Ibn Zohr · Équipe de 3 · Encadrante : Mme Khadija Touya</p>
-          <p>Conception, déploiement et sécurisation d'une infrastructure de cloud privé VMware qui simule un environnement d'entreprise : serveurs virtualisés, administration centralisée et services réseau.</p>
-        </div>
-        <div class="p-visual">
-          <svg viewBox="0 0 440 290" role="img" aria-label="Hôte ESXi avec deux vSwitch isolés : gestion avec vCenter, production avec Windows Server 2019 et un poste client">
-            <g font-family="Inter,sans-serif" font-size="11.5">
-              <rect x="10" y="8" width="420" height="274" rx="14" fill="none" stroke="#3b4a6b" stroke-dasharray="5 5"/>
-              <text x="26" y="32" fill="#8fb0ff" font-weight="600" font-size="12.5">Hôte VMware ESXi · 192.168.10.10</text>
-              <rect x="26" y="48" width="185" height="216" rx="10" fill="#161e33" stroke="#33415f"/>
-              <text x="40" y="72" fill="#fff" font-weight="600">vSwitch0 · Gestion</text><text x="40" y="89" fill="#8b94aa">192.168.10.0/24</text>
-              <rect x="40" y="104" width="157" height="54" rx="8" fill="#1d3fb8"/><text x="118" y="127" fill="#fff" text-anchor="middle" font-weight="600">vCenter (VCSA)</text><text x="118" y="145" fill="#c9d5fb" text-anchor="middle">192.168.10.20</text>
-              <rect x="229" y="48" width="185" height="216" rx="10" fill="#161e33" stroke="#33415f"/>
-              <text x="243" y="72" fill="#fff" font-weight="600">vSwitch1 · Production</text><text x="243" y="89" fill="#8b94aa">192.168.20.0/24</text>
-              <rect x="243" y="104" width="157" height="64" rx="8" fill="#22305a"/><text x="321" y="125" fill="#fff" text-anchor="middle" font-weight="600">WS2019-DC</text><text x="321" y="142" fill="#c9d5fb" text-anchor="middle">AD · DNS · DHCP</text><text x="321" y="158" fill="#8b94aa" text-anchor="middle">192.168.20.10</text>
-              <rect x="243" y="182" width="157" height="64" rx="8" fill="#22305a"/><text x="321" y="203" fill="#fff" text-anchor="middle" font-weight="600">Poste client</text><text x="321" y="220" fill="#c9d5fb" text-anchor="middle">Joint au domaine</text><text x="321" y="236" fill="#8b94aa" text-anchor="middle">IP par DHCP</text>
-              <rect x="190" y="200" width="60" height="22" rx="11" fill="#e2f5e8"/><text x="220" y="215" fill="#14532d" text-anchor="middle" font-size="10.5" font-weight="600">isolés</text>
-            </g>
-          </svg>
-        </div>
-      </div>
-      <div class="kpis">
-        <div class="kpi"><b>10/10</b><span>objectifs validés pendant la campagne de tests</span></div>
-        <div class="kpi"><b>≈ 9 Gbit/s</b><span>débit TCP entre machines virtuelles (iPerf3)</span></div>
-        <div class="kpi"><b>&lt; 2 min</b><span>pour restaurer une VM depuis un snapshot</span></div>
-      </div>
-      <div class="p-body">
-        <div><h4>Réalisation</h4><ul>
-          <li>Hyperviseur ESXi en virtualisation imbriquée sous VMware Workstation, administré avec vCenter Server (VCSA), datacenter et cluster.</li>
-          <li>Windows Server 2019 : contrôleur de domaine Active Directory, DNS et DHCP. Poste client joint au domaine, GPO appliquées.</li>
-          <li>Deux vSwitch standards qui séparent le réseau de gestion du réseau de production.</li>
-          <li>Plan d'adressage IP et dimensionnement CPU, RAM et stockage.</li>
-        </ul></div>
-        <div><h4>Sécurité et validation</h4><ul>
-          <li>Moindre privilège, RBAC dans vCenter avec 4 rôles, authentification via Active Directory.</li>
-          <li>Durcissement d'ESXi et du pare-feu Windows ; promiscuité, changement d'adresse MAC et transmission forgée désactivés.</li>
-          <li>Isolation vérifiée : un ping de la production vers la gestion échoue à 100 %.</li>
-          <li>Snapshots planifiés et restauration testée.</li>
-        </ul></div>
-      </div>
-      <p class="note">Le débit élevé s'explique par des échanges en mémoire entre VM du même hôte. Pistes d'amélioration identifiées : vSAN (haute disponibilité, vMotion), NSX, supervision, automatisation avec PowerCLI ou Ansible.</p>
-      <div class="p-foot">
-        <div class="tags"><span>VMware ESXi</span><span>vCenter Server</span><span>Windows Server 2019</span><span>Active Directory</span><span>DNS</span><span>DHCP</span><span>vSwitch</span><span>RBAC</span><span>Snapshots</span><span>iPerf3</span></div>
-      </div>
-    </article>
-
-    <article class="project">
-      <div class="p-top">
-        <div class="p-info">
-          <span class="p-index">05</span><span class="status">Réalisé en stage · soutenu le 9 juin 2026</span>
-          <h3>Architecture de cybersécurité pour un réseau SCADA</h3>
-          <p class="p-ctx">NOMAC (ACWA Power), centrale Nour I, Ouarzazate</p>
-          <p>Conception d'une architecture qui protège les systèmes SCADA et le réseau industriel d'une centrale, de la segmentation jusqu'à la détection d'intrusion. Elle est mise en œuvre et testée dans un laboratoire VMware isolé.</p>
-        </div>
-        <div class="p-visual">
-          <svg viewBox="0 0 440 290" role="img" aria-label="Défense en profondeur : périmètre, segmentation, détection, supervision et tests d'intrusion">
-            <g font-family="Inter,sans-serif" font-size="12">
-              <rect x="20" y="14" width="400" height="262" rx="16" fill="#161e33" stroke="#33415f"/>
-              <rect x="50" y="44" width="340" height="202" rx="14" fill="#1a2440" stroke="#3b4a6b"/>
-              <rect x="80" y="74" width="280" height="142" rx="12" fill="#22305a" stroke="#4a5b85"/>
-              <rect x="120" y="104" width="200" height="82" rx="10" fill="#1d3fb8"/>
-              <text x="220" y="34" fill="#8b94aa" text-anchor="middle">Périmètre · FortiGate NGFW · VPN IPsec</text>
-              <text x="220" y="64" fill="#a3abbe" text-anchor="middle">Segmentation · VLAN et DMZ</text>
-              <text x="220" y="94" fill="#c9d5fb" text-anchor="middle">Détection · IDS/IPS industriel</text>
-              <text x="220" y="140" fill="#fff" text-anchor="middle" font-weight="600" font-size="14">Systèmes SCADA</text>
-              <text x="220" y="160" fill="#c9d5fb" text-anchor="middle">ScadaBR · Modbus TCP</text>
-              <text x="220" y="236" fill="#8fb0ff" text-anchor="middle" font-weight="600">Splunk SIEM · corrélation des logs</text>
-              <rect x="300" y="250" width="110" height="20" rx="10" fill="#fde68a"/><text x="355" y="264" fill="#713f12" text-anchor="middle" font-size="10.5" font-weight="600">Pentest Kali Linux</text>
-            </g>
-          </svg>
-        </div>
-      </div>
-      <div class="p-body">
-        <div><h4>Défense du réseau</h4><ul>
-          <li>Segmentation en VLAN et DMZ, filtrage avec un pare-feu FortiGate nouvelle génération, VPN IPsec.</li>
-          <li>Détection et prévention d'intrusion (IDS/IPS) avec signatures industrielles.</li>
-          <li>Collecte et corrélation des logs avec Splunk (SIEM).</li>
-        </ul></div>
-        <div><h4>Tests et conformité</h4><ul>
-          <li>Environnement SCADA simulé avec ScadaBR et Modbus TCP.</li>
-          <li>Tests d'intrusion depuis Kali Linux : Nmap, hping3, Hydra.</li>
-          <li>Démarche alignée sur IEC 62443 et ISO 27001.</li>
-        </ul></div>
-      </div>
-      <div class="p-foot">
-        <div class="tags"><span>FortiGate</span><span>VLAN / DMZ</span><span>IPsec</span><span>IDS/IPS</span><span>Splunk</span><span>Kali Linux</span><span>ScadaBR</span><span>IEC 62443</span><span>ISO 27001</span></div>
-        <a class="link-arrow" href="https://github.com/hytamos-glitch/scada-cybersecurity" target="_blank" rel="noopener">Voir le dépôt GitHub ↗</a>
-      </div>
-    </article>
-  </section>
-
-  <section id="parcours" class="reveal">
-    <div class="sec-head"><h2>Parcours</h2><span>03 · Formation et expériences</span></div>
-    <div class="journey">
-      <div>
-        <h5>Formation</h5>
-        <div class="timeline">
-          <div class="item current"><small>2026 – 2027 · en cours</small><h4>Bachelor Réseaux, Cloud et Cybersécurité</h4><p>EST Kelaat des Sraghna</p></div>
-          <div class="item"><small>2026</small><h4>DUT Gestion des Réseaux et Sécurité</h4><p>EST Ouarzazate, Université Ibn Zohr</p></div>
-          <div class="item"><small>2024</small><h4>Baccalauréat Sciences Physiques et Chimie</h4><p>Lycée Idriss Premier, Agdez</p></div>
-        </div>
-      </div>
-      <div>
-        <h5>Expérience</h5>
-        <div class="timeline">
-          <div class="item"><small>2 mois · NOMAC (ACWA Power), Ouarzazate</small><h4>Stagiaire technique, Data Center Nour I</h4><p>Configuration et câblage de racks, support et résolution d'incidents (niveau 1), participation à des travaux sur l'infrastructure de cybersécurité.</p></div>
-          <div class="item"><small>1 mois · NOMAC (ACWA Power), Ouarzazate</small><h4>Stagiaire d'initiation, Data Center Nour II</h4><p>Découverte de l'environnement data center, initiation à la configuration de switches et de points d'accès.</p></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="competences" class="reveal">
-    <div class="sec-head"><h2>Compétences</h2><span>04 · Ce que je sais faire, et ce qui l'atteste</span></div>
-    <div class="skills">
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="9" y="15" width="6" height="6" rx="1"/><path d="M6 9v3h12V9M12 12v3"/></svg></div><h4>Réseaux</h4><div class="chips"><span>Switches et points d'accès</span><span>VLAN</span><span>DMZ</span><span>VPN IPsec</span><span>Racks data center</span></div></div>
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h4>Sécurité</h4><div class="chips"><span>FortiGate</span><span>IDS/IPS</span><span>Splunk SIEM</span><span>Kali Linux</span><span>Nmap</span><span>hping3</span><span>Hydra</span><span>IEC 62443</span><span>ISO 27001</span></div></div>
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M7 18a4 4 0 010-8 5 5 0 019.6-1.5A3.5 3.5 0 0117 18z"/></svg></div><h4>Virtualisation et systèmes</h4><div class="chips"><span>VMware ESXi</span><span>vCenter Server</span><span>VMware Workstation</span><span>Windows Server 2019</span><span>Active Directory</span><span>DNS / DHCP</span><span>Ubuntu</span></div></div>
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M3 21h18M5 21V10l5 3V10l5 3V6l4-2v17"/></svg></div><h4>Systèmes industriels</h4><div class="chips"><span>SCADA</span><span>ScadaBR</span><span>Modbus TCP</span></div></div>
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></div><h4>Développement &amp; outils</h4><div class="chips"><span>Python</span><span>FastAPI</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>Supabase</span><span>Docker</span><span>CI/CD (GitHub Actions)</span><span>Git</span></div></div>
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></div><h4>Support</h4><div class="chips"><span>Support technique</span><span>Résolution d'incidents</span></div></div>
-      <div class="skill"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><circle cx="12" cy="11" r="2.1"/><path d="M12 13.1V15.5"/></svg></div><h4>Sécurité IA / LLM</h4><div class="chips"><span>OWASP LLM Top 10</span><span>Prompt Injection</span><span>RAG</span><span>Red &amp; Blue Team</span><span>Garde-fous</span><span>LLM Security</span></div></div>
-    </div>
-    <span class="kicker">Certifications</span>
-    <div class="certs">
-      <div class="cert"><small>ANSSI</small><h4>SecNumacadémie</h4><p>Février 2026</p></div>
-      <div class="cert"><small>Fortinet</small><h4>Fortinet Certified Fundamentals – Cybersecurity</h4><p>Novembre 2025</p></div>
-      <div class="cert"><small>Google</small><h4>Foundations of Cybersecurity</h4><p>Octobre 2025</p></div>
-      <div class="cert"><small>Cisco</small><h4>Network Support and Security</h4><p>Septembre 2025</p></div>
-    </div>
-  </section>
-
-  <div class="contact reveal" id="contact">
-    <div>
-      <h2>Discutons de votre <em>stage.</em></h2>
-      <p>Vous avez un sujet réseau, cloud, virtualisation ou cybersécurité pour avril 2027 ? Écrivez-moi, je réponds rapidement. Références disponibles sur demande.</p>
-      <div style="display:flex;gap:10px;margin-top:28px;flex-wrap:wrap;position:relative">
-        <a class="btn btn-light" href="mailto:haytamtouile9@gmail.com?subject=Proposition%20de%20stage%20PFE">Envoyer un e-mail</a>
-      </div>
-    </div>
-    <div class="contact-side">
-      <a class="c-line" href="mailto:haytamtouile9@gmail.com"><span>haytamtouile9@gmail.com</span><small>E-mail</small></a>
-      <a class="c-line" href="tel:+212611948629"><span>+212 611 948 629</span><small>Téléphone</small></a>
-      <a class="c-line" href="https://www.linkedin.com/in/haytam-touile-77748a307/" target="_blank" rel="noopener"><span>haytam-touile</span><small>LinkedIn ↗</small></a>
-      <a class="c-line" href="https://github.com/hytamos-glitch" target="_blank" rel="noopener"><span>hytamos-glitch</span><small>GitHub ↗</small></a>
+  <div class="intro-b" id="introB" hidden>
+    <h2>Que voulez-vous voir&nbsp;?</h2>
+    <div class="profiles">
+      <button data-mode="tout"><i class="pf"><img src="assets/img/avatar.webp" alt=""></i><b>Tout</b><small>Le portfolio complet</small></button>
+      <button data-mode="simple"><i class="pf p2">3D</i><b>Découverte</b><small>Les projets, expliqués simplement</small></button>
+      <button data-mode="tech"><i class="pf p3">&lt;/&gt;</i><b>Technique</b><small>Les détails déjà ouverts</small></button>
+      <button data-mode="parcours"><i class="pf p4">HT</i><b>Parcours</b><small>Qui je suis, d'où je viens</small></button>
     </div>
   </div>
+  <button class="skip" id="skip">Passer l'intro</button>
+</div>
 
-  <footer><span>© 2026 Haytam Touile</span><span>Ouarzazate, Maroc</span></footer>
+<nav id="nav"><div class="bar">
+  <a class="logo" href="#top">HAYTAM</a>
+  <div class="menu" id="menu"><a href="#projets">Projets</a><a href="#competences">Compétences</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></div>
+  <button class="who" id="who" aria-label="Changer de vue"><img src="assets/img/avatar.webp" alt=""></button>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="hero-t">
+    <h1>Haytam <span>Touile</span></h1>
+    <p class="meta"><b>5 projets</b><span>4 certifications</span><span>Ouarzazate, Maroc</span></p>
+    <p class="lead">Je conçois des réseaux, je les protège et je les fais évoluer vers le cloud. Étudiant en Bachelor Réseaux, Cloud et Cybersécurité, j'apprends en construisant.</p>
+    <div class="cta"><a class="btn btn-w" href="#projets">▶ Voir les projets</a><a class="btn btn-g" href="#apropos">À propos de moi</a></div>
+  </div>
+  <img class="hero-p" src="assets/img/haytam.webp" width="726" height="1330" alt="Haytam Touile, en costume noir et lunettes miroir" fetchpriority="high">
+</header>
+
+<main>
+<section class="row-s" aria-label="Explorer"><h2 class="mini">À explorer</h2>
+  <div class="row">
+    <a class="ep" href="#projets" style="--i:url(img/centrale.jpg);--p:50% 82%;--c:#7a1420"><small>5 projets</small><b>Mes projets</b></a>
+    <a class="ep" href="#competences" style="--c:#1b4f86"><small>7 domaines</small><b>Mes compétences</b></a>
+    <a class="ep" href="#certifs" style="--c:#8a5a12"><small>ANSSI, Fortinet, Google, Cisco</small><b>Certifications</b></a>
+    <a class="ep" href="#parcours" style="--c:#0d5a41"><small>De 2024 à aujourd'hui</small><b>Mon parcours</b></a>
+    <a class="ep" href="#contact" style="--c:#4a1d6b"><small>Une question ?</small><b>Me contacter</b></a>
+  </div>
+</section>
+
+<section id="projets"><h2 class="big">Mes projets</h2><p class="sub">Chaque projet a sa page : le problème, la vidéo, et ce que j'ai compris en le faisant.</p>
+<!--projets-->
+<a class="pj" href="scada.html"><div class="pj-i"><img src="assets/img/3d-scada.webp" alt="" loading="lazy"></div><div class="pj-t"><p class="num">Projet 1 · 3D</p><h3>Sécurité SCADA</h3><p>Une attaque contre une centrale peut arrêter une production bien réelle. Ce projet place cinq barrières entre l'attaquant et les machines, puis vérifie qu'elles tiennent.</p><p class="kn"><b>5</b> couches de défense</p><span class="go">Voir le projet →</span></div></a>
+<a class="pj" href="cloud.html"><div class="pj-i"><img src="assets/img/3d-cloud.webp" alt="" loading="lazy"></div><div class="pj-t"><p class="num">Projet 2 · 3D</p><h3>Cloud privé</h3><p>Un seul serveur bien partagé peut remplacer plusieurs machines. Ce projet construit ce partage, le sécurise et prouve qu'il se remet d'une erreur en moins de deux minutes.</p><p class="kn"><b>10/10</b> objectifs validés aux tests</p><span class="go">Voir le projet →</span></div></a>
+<a class="pj" href="llm.html"><div class="pj-i"><img src="assets/img/3d-llm.webp" alt="" loading="lazy"></div><div class="pj-t"><p class="num">Projet 3 · 3D</p><h3>Sécurité d'une IA</h3><p>Les assistants IA commencent à agir à notre place. Ce projet montre comment une simple page web peut les tromper, et mesure ce que valent vraiment les protections.</p><p class="kn"><b>23 → 1</b> attaques réussies sur 30</p><span class="go">Voir le projet →</span></div></a>
+<a class="pj" href="smartapply.html"><div class="pj-i"><img src="assets/img/smartapply.jpg" alt="" loading="lazy"></div><div class="pj-t"><p class="num">Projet 4 · En développement</p><h3>SmartApply</h3><p>Adapter son CV à chaque offre prend du temps, et beaucoup d'IA inventent. SmartApply fait gagner ce temps en restant fidèle à ce que la personne sait vraiment faire.</p><p class="kn"><b>6</b> critères dans le score</p><span class="go">Voir le projet →</span></div></a>
+<a class="pj" href="pentest.html"><div class="pj-i"><img src="assets/img/3d-pentest.webp" alt="" loading="lazy"></div><div class="pj-t"><p class="num">Projet 5 · En développement</p><h3>Plateforme de pentest</h3><p>Un test d'intrusion produit des centaines de lignes, et peu de certitudes. Cette plateforme garde le périmètre, les preuves et la décision humaine au même endroit.</p><p class="kn"><b>10</b> outils intégrés</p><span class="go">Voir le projet →</span></div></a>
+<!--/projets-->
+</section>
+
+<section id="competences"><h2 class="big">Mes compétences</h2>
+  <div class="uni"><div class="cats" role="tablist" aria-label="Domaines"></div><div class="pane" role="tabpanel" id="pane" tabindex="0"></div></div>
+  <h3 class="mini" id="certifs">Certifications</h3>
+  <div class="row certs"><div><small>ANSSI</small><b>SecNumacadémie</b><span>Février 2026</span></div><div><small>Fortinet</small><b>Certified Fundamentals – Cybersecurity</b><span>Novembre 2025</span></div><div><small>Google</small><b>Foundations of Cybersecurity</b><span>Octobre 2025</span></div><div><small>Cisco</small><b>Network Support and Security</b><span>Septembre 2025</span></div></div>
+</section>
+
+<section id="apropos"><h2 class="big">À propos</h2>
+  <div class="about"><div class="portrait"><img src="assets/img/portrait.webp" alt="Portrait de Haytam Touile" loading="lazy" width="704" height="793"></div>
+  <div><p class="quote">Je construis, je teste les limites, puis je répare. C'est comme ça que j'apprends la sécurité.</p>
+    <p>J'ai passé trois mois dans les data centers de NOMAC (ACWA Power), sur les centrales Nour I et II : câblage de racks, résolution d'incidents et participation à des travaux de cybersécurité.</p>
+    <dl><div><dt>Domaines</dt><dd>Réseaux, cloud, cybersécurité</dd></div><div><dt>Langues</dt><dd>Arabe (maternelle), français et anglais (professionnel)</dd></div><div><dt>Lieu</dt><dd>Ouarzazate, Maroc</dd></div></dl></div></div>
+  <h3 class="mini" id="parcours">Mon parcours, saison par saison</h3>
+  <ol class="seasons">
+    <li><small>2024</small><b>Baccalauréat Sciences Physiques et Chimie</b><span>Lycée Idriss Premier, Agdez</span></li>
+    <li><small>1 mois</small><b>Stage d'initiation, Data Center Nour II</b><span>NOMAC · découverte, configuration de switches et de points d'accès</span></li>
+    <li><small>2 mois</small><b>Stage technique, Data Center Nour I</b><span>NOMAC · racks, support niveau 1, cybersécurité</span></li>
+    <li><small>2026</small><b>DUT Gestion des Réseaux et Sécurité</b><span>EST Ouarzazate, Université Ibn Zohr</span></li>
+    <li class="now"><small>2026 – 2027 · en cours</small><b>Bachelor Réseaux, Cloud et Cybersécurité</b><span>EST Kelaat des Sraghna</span></li>
+  </ol>
+</section>
+
+<section id="contact" class="end"><h2>À suivre…</h2><p>Une question sur un projet, une idée ou un retour&nbsp;? Écrivez-moi.</p>
+  <div class="cta"><a class="btn btn-r" href="mailto:haytamtouile9@gmail.com">Envoyer un e-mail</a><a class="btn btn-g" href="https://www.linkedin.com/in/haytam-touile-77748a307/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn btn-g" href="https://github.com/hytamos-glitch" target="_blank" rel="noopener">GitHub ↗</a></div>
+  <p class="co"><a href="mailto:haytamtouile9@gmail.com">haytamtouile9@gmail.com</a><a href="tel:+212611948629">+212 611 948 629</a></p>
+</section>
 </main>
-
-<script>
-const b=document.getElementById('burger'),m=document.getElementById('menu');
-b.addEventListener('click',()=>m.classList.toggle('open'));
-m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:0,rootMargin:"0px 0px -60px"});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-</script>
-</body>
-</html>
+<footer>© 2026 Haytam Touile · Ouarzazate, Maroc</footer>
+<script src="assets/site.js" defer></script>
+</body></html>

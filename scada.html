@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sécurité SCADA – Haytam Touile</title>
+<meta name="description" content="Une attaque contre une centrale peut arrêter une production bien réelle. Ce projet place cinq barrières entre l'attaquant et les machines, puis vérifie qu'elles tiennent.">
+<meta name="theme-color" content="#08080d">
+<meta property="og:title" content="Sécurité SCADA – Haytam Touile"><meta property="og:description" content="Une attaque contre une centrale peut arrêter une production bien réelle. Ce projet place cinq barrières entre l'attaquant et les machines, puis vérifie qu'elles tiennent.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://hytamos-glitch.github.io/scada.html"><meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://hytamos-glitch.github.io/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hytamos-glitch.github.io/scada.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308080d'/%3E%3Cpath d='M16 12h9v16h14V12h9v40h-9V36H25v16h-9z' fill='%23ff2a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>.stage canvas,.steps,.burger{display:none}.fallback{display:block}</style></noscript>
+</head>
+<body class="fiche">
+<nav id="nav"><div class="bar">
+  <a class="logo" href="index.html#top">HAYTAM</a>
+  <div class="menu" id="menu"><a href="index.html#projets">Tous les projets</a><a href="index.html#competences">Compétences</a><a href="index.html#apropos">À propos</a><a href="index.html#contact">Contact</a></div>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></nav>
+<header class="ph-hero c-scada"><img src="assets/img/centrale.jpg" alt="" style="object-position:50% 78%">
+  <div><p class="num">Projet 1 sur 5</p><h1>Protéger une centrale solaire</h1><p class="lead">Une attaque contre une centrale peut arrêter une production bien réelle. Ce projet place cinq barrières entre l'attaquant et les machines, puis vérifie qu'elles tiennent.</p>
+  <div class="cta"><a class="btn btn-w" href="#video">▶ La vidéo</a><a class="btn btn-g" href="#principe">Explorer en 3D</a></div></div></header>
+<main>
+<section class="valeur" aria-label="La valeur du projet"><div class="trio"><div><h2>Le problème</h2><p>Les automates d'une centrale parlent en Modbus TCP, un protocole sans mot de passe ni chiffrement. Celui qui atteint le réseau peut leur donner des ordres.</p></div><div><h2>Ce que j'ai fait</h2><p>J'ai conçu une défense en cinq couches et je l'ai montée dans un laboratoire isolé. Ensuite, je l'ai attaquée moi-même depuis Kali Linux.</p></div><div><h2>Le résultat</h2><p>Les six scénarios d'attaque ont été détectés et enregistrés. Depuis l'extérieur, la zone industrielle est restée invisible au scan.</p></div></div>
+  <ul class="bign"><li><b>5</b><span>couches de défense</span></li><li><b>3</b><span>zones séparées</span></li><li><b>6/6</b><span>scénarios d'attaque détectés</span></li></ul></section>
+<section id="video"><h2 class="big">La vidéo</h2><div class="vid"><video controls playsinline preload="none" poster="assets/video/scada.jpg"><source src="assets/video/scada.mp4" type="video/mp4"></video></div><p class="sub">Voix en anglais (générée avec ElevenLabs), sous-titres en français.</p></section>
+<section id="principe"><h2 class="big">Le principe en 3D</h2><p class="sub">Suivez les cinq étapes, ou faites tourner la scène avec la souris ou le doigt.</p>
+  <div class="show" data-scene="scada"><div class="stage"><canvas role="img" aria-label="Maquette 3D d'une centrale solaire protégée par un pare-feu et supervisée par Splunk"></canvas><img class="fallback" src="assets/img/centrale.jpg" alt="" loading="lazy"><div class="cap" aria-live="polite"><b></b><p></p></div></div><div class="steps"></div></div></section>
+<section id="compris"><h2 class="big">Ce que j'ai compris</h2><div class="lec"><div><h3>Quand le protocole est faible, on protège le chemin</h3><p>Modbus ne vérifie pas qui parle, et je ne peux pas le changer. J'ai compris qu'il faut alors contrôler l'accès : des zones séparées, et un pare-feu qui refuse tout ce qui n'est pas autorisé.</p></div><div><h3>Détecter et bloquer sont deux choses différentes</h3><p>Pendant mes tests, des attaques ont été arrêtées, une autre a seulement été enregistrée. Sans les journaux de Splunk, je n'aurais pas vu la différence.</p></div><div><h3>Une panne s'explique avant de se corriger</h3><p>Deux cartes réseau en conflit sur Ubuntu, des dépendances de ScadaBR, des règles FortiGate à revoir : résoudre ces blocages m'a appris à faire un vrai diagnostic.</p></div></div><p class="lim"><b>Les limites, et la suite.</b> Les tests ont eu lieu dans un laboratoire simulé, pas sur la vraie centrale. Pour aller plus loin : chiffrer Modbus, ajouter la double authentification et des signatures industrielles à jour.</p></section>
+<section id="technique"><h2 class="mini">Pour les curieux</h2><p class="ctx">Stage NOMAC (ACWA Power), centrale Nour I · soutenu le 9 juin 2026</p><div class="tags"><span>FortiGate</span><span>VLAN / DMZ</span><span>IPsec</span><span>IDS/IPS</span><span>Splunk</span><span>Kali Linux</span><span>ScadaBR</span></div>
+  <details><summary>Détails techniques</summary><div class="cols"><div><h4>Défense du réseau</h4><ul><li>Segmentation en VLAN et DMZ, pare-feu FortiGate nouvelle génération, VPN IPsec.</li><li>Détection et prévention d'intrusion (IDS/IPS) avec signatures industrielles.</li><li>Collecte et corrélation des logs avec Splunk (SIEM).</li></ul></div><div><h4>Tests et conformité</h4><ul><li>Environnement SCADA simulé avec ScadaBR et Modbus TCP.</li><li>Tests d'intrusion depuis Kali Linux : Nmap, hping3, Hydra.</li><li>Démarche alignée sur IEC 62443 et ISO 27001.</li></ul></div></div>
+  <a class="lk" href="https://github.com/hytamos-glitch/scada-cybersecurity" target="_blank" rel="noopener">Voir le dépôt GitHub ↗</a></details></section>
+<a class="next c-cloud" href="cloud.html"><small>Projet suivant</small><b>Cloud privé</b><span>→</span></a>
+</main>
+<footer>© 2026 Haytam Touile · <a href="index.html#contact">Me contacter</a></footer>
+<script src="assets/site.js" defer></script>
+</body></html>

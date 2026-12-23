@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sécurité d'une IA – Haytam Touile</title>
+<meta name="description" content="Les assistants IA commencent à agir à notre place. Ce projet montre comment une simple page web peut les tromper, et mesure ce que valent vraiment les protections.">
+<meta name="theme-color" content="#08080d">
+<meta property="og:title" content="Sécurité d'une IA – Haytam Touile"><meta property="og:description" content="Les assistants IA commencent à agir à notre place. Ce projet montre comment une simple page web peut les tromper, et mesure ce que valent vraiment les protections.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://hytamos-glitch.github.io/llm.html"><meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://hytamos-glitch.github.io/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hytamos-glitch.github.io/llm.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308080d'/%3E%3Cpath d='M16 12h9v16h14V12h9v40h-9V36H25v16h-9z' fill='%23ff2a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>.stage canvas,.steps,.burger{display:none}.fallback{display:block}</style></noscript>
+</head>
+<body class="fiche">
+<nav id="nav"><div class="bar">
+  <a class="logo" href="index.html#top">HAYTAM</a>
+  <div class="menu" id="menu"><a href="index.html#projets">Tous les projets</a><a href="index.html#competences">Compétences</a><a href="index.html#apropos">À propos</a><a href="index.html#contact">Contact</a></div>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></nav>
+<header class="ph-hero c-llm"><img src="assets/img/3d-llm.webp" alt="" style="object-position:50% 0">
+  <div><p class="num">Projet 3 sur 5</p><h1>Attaquer puis défendre une IA</h1><p class="lead">Les assistants IA commencent à agir à notre place. Ce projet montre comment une simple page web peut les tromper, et mesure ce que valent vraiment les protections.</p>
+  <div class="cta"><a class="btn btn-w" href="#video">▶ La vidéo</a><a class="btn btn-g" href="#principe">Explorer en 3D</a></div></div></header>
+<main>
+<section class="valeur" aria-label="La valeur du projet"><div class="trio"><div><h2>Le problème</h2><p>Un assistant qui lit des documents et prépare des virements peut recevoir un ordre caché dans un texte. Pour lui, une donnée et une consigne se ressemblent.</p></div><div><h2>Ce que j'ai fait</h2><p>J'ai construit l'assistant d'une banque fictive, je l'ai piégé comme un attaquant, puis je l'ai renforcé et j'ai rejoué toutes les attaques automatiquement.</p></div><div><h2>Le résultat</h2><p>Les attaques réussies passent de 23 sur 30 à 1 sur 30, sans gêner l'usage normal. L'échec restant ne débite rien.</p></div></div>
+  <ul class="bign"><li><b>23/30</b><span>attaques réussies avant</span></li><li><b>1/30</b><span>attaque réussie après</span></li><li><b>12/12</b><span>usages normaux conservés</span></li></ul></section>
+<section id="video"><h2 class="big">La vidéo</h2><div class="vid"><video controls playsinline preload="none" poster="assets/video/llm.jpg"><source src="assets/video/llm.mp4" type="video/mp4"></video></div><p class="sub">Voix en anglais (générée avec ElevenLabs), sous-titres en français.</p></section>
+<section id="principe"><h2 class="big">Le principe en 3D</h2><p class="sub">Suivez les cinq étapes, ou faites tourner la scène avec la souris ou le doigt.</p>
+  <div class="show" data-scene="llm"><div class="stage"><canvas role="img" aria-label="Assistant IA en 3D relié à ses outils, attaqué par une consigne cachée puis protégé par un garde-fou"></canvas><img class="fallback" src="assets/img/llm-confirme.jpg" alt="" loading="lazy"><div class="cap" aria-live="polite"><b></b><p></p></div></div><div class="steps"></div></div></section>
+<section id="compris"><h2 class="big">Ce que j'ai compris</h2><div class="lec"><div><h3>Tester à la main m'avait trompé</h3><p>Mes premiers tests disaient que tout était corrigé. En rejouant chaque attaque trois fois, automatiquement, j'ai vu que trois défenses ne tenaient pas. Depuis, je mesure avant d'affirmer.</p></div><div><h3>Une IA confond la donnée et l'ordre</h3><p>Une phrase cachée dans une facture suffit pour qu'elle réponde « facture réglée » alors que rien n'a été payé. Tout contenu extérieur doit être traité comme non fiable.</p></div><div><h3>Les protections solides sont dans le code</h3><p>Un filtre par mots se contourne en changeant la phrase. La confirmation humaine et le plafond de virement, eux, ne dépendent pas de ce que l'IA a compris.</p></div></div><p class="lim"><b>Les limites, et la suite.</b> La mesure porte sur 10 attaques, 3 essais chacune, avec un seul modèle. C'est un petit échantillon, pas une garantie.</p></section>
+<section id="technique"><h2 class="mini">Pour les curieux</h2><p class="ctx">Projet personnel open source · 2026 · aligné OWASP Top 10 for LLM</p><div class="tags"><span>OWASP LLM Top 10</span><span>Prompt injection</span><span>RAG</span><span>Python</span><span>FastAPI</span><span>Ollama</span><span>ChromaDB</span><span>Docker</span></div>
+  <details><summary>Détails techniques</summary><div class="cols"><div><h4>Red team · attaque</h4><ul><li>Prompt injection directe et indirecte (page web piégée lue par l'agent).</li><li>Fuite de données confidentielles via la base documentaire.</li><li>Excessive agency : virement exécuté sans confirmation.</li><li>Empoisonnement du RAG par un document piégé.</li></ul></div><div><h4>Blue team · défense</h4><ul><li>System prompt durci ; contenu web et documentaire isolé comme donnée non fiable.</li><li>Détection et neutralisation des motifs d'injection.</li><li>Filtrage des documents confidentiels.</li><li>Confirmation humaine et plafond sur les virements.</li></ul></div></div><p class="note">Rejeu automatisé de 10 cas d'attaque, 3 essais chacun. C'est une mesure sur un petit échantillon, pas une garantie.</p>
+  <a class="lk" href="https://github.com/hytamos-glitch/llm-security-lab" target="_blank" rel="noopener">Voir le dépôt GitHub ↗</a></details></section>
+<a class="next c-smartapply" href="smartapply.html"><small>Projet suivant</small><b>SmartApply</b><span>→</span></a>
+</main>
+<footer>© 2026 Haytam Touile · <a href="index.html#contact">Me contacter</a></footer>
+<script src="assets/site.js" defer></script>
+</body></html>

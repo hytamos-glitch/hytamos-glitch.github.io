@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cloud privé – Haytam Touile</title>
+<meta name="description" content="Un seul serveur bien partagé peut remplacer plusieurs machines. Ce projet construit ce partage, le sécurise et prouve qu'il se remet d'une erreur en moins de deux minutes.">
+<meta name="theme-color" content="#08080d">
+<meta property="og:title" content="Cloud privé – Haytam Touile"><meta property="og:description" content="Un seul serveur bien partagé peut remplacer plusieurs machines. Ce projet construit ce partage, le sécurise et prouve qu'il se remet d'une erreur en moins de deux minutes.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://hytamos-glitch.github.io/cloud.html"><meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://hytamos-glitch.github.io/assets/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://hytamos-glitch.github.io/cloud.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308080d'/%3E%3Cpath d='M16 12h9v16h14V12h9v40h-9V36H25v16h-9z' fill='%23ff2a3d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>.stage canvas,.steps,.burger{display:none}.fallback{display:block}</style></noscript>
+</head>
+<body class="fiche">
+<nav id="nav"><div class="bar">
+  <a class="logo" href="index.html#top">HAYTAM</a>
+  <div class="menu" id="menu"><a href="index.html#projets">Tous les projets</a><a href="index.html#competences">Compétences</a><a href="index.html#apropos">À propos</a><a href="index.html#contact">Contact</a></div>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+</div></nav>
+<header class="ph-hero c-cloud"><img src="assets/img/3d-cloud.webp" alt="" style="object-position:50% 0">
+  <div><p class="num">Projet 2 sur 5</p><h1>Construire un cloud privé</h1><p class="lead">Un seul serveur bien partagé peut remplacer plusieurs machines. Ce projet construit ce partage, le sécurise et prouve qu'il se remet d'une erreur en moins de deux minutes.</p>
+  <div class="cta"><a class="btn btn-w" href="#video">▶ La vidéo</a><a class="btn btn-g" href="#principe">Explorer en 3D</a></div></div></header>
+<main>
+<section class="valeur" aria-label="La valeur du projet"><div class="trio"><div><h2>Le problème</h2><p>Acheter un serveur par service coûte cher, et chacun reste souvent sous-utilisé. Mais tout réunir sur une machine crée un nouveau risque : une seule faille peut tout toucher.</p></div><div><h2>Ce que j'ai fait</h2><p>En équipe de trois, nous avons installé l'hyperviseur, les machines virtuelles et les services réseau, puis séparé l'administration de la production et limité les droits de chacun.</p></div><div><h2>Le résultat</h2><p>Les dix objectifs du projet ont été validés par des tests : services, droits, isolation, débit et restauration.</p></div></div>
+  <ul class="bign"><li><b>10/10</b><span>objectifs validés aux tests</span></li><li><b>≈ 9 Gbit/s</b><span>entre machines virtuelles</span></li><li><b>&lt; 2 min</b><span>pour restaurer une machine</span></li></ul></section>
+<section id="video"><h2 class="big">La vidéo</h2><div class="vid"><video controls playsinline preload="none" poster="assets/video/cloud.jpg"><source src="assets/video/cloud.mp4" type="video/mp4"></video></div><p class="sub">Voix en anglais (générée avec ElevenLabs), sous-titres en français.</p></section>
+<section id="principe"><h2 class="big">Le principe en 3D</h2><p class="sub">Suivez les cinq étapes, ou faites tourner la scène avec la souris ou le doigt.</p>
+  <div class="show" data-scene="cloud"><div class="stage"><canvas role="img" aria-label="Serveur physique ouvert en 3D dont sortent trois machines virtuelles réparties sur deux réseaux"></canvas><img class="fallback" src="assets/img/esxi.jpg" alt="" loading="lazy"><div class="cap" aria-live="polite"><b></b><p></p></div></div><div class="steps"></div></div></section>
+<section id="compris"><h2 class="big">Ce que j'ai compris</h2><div class="lec"><div><h3>L'administration doit avoir son propre réseau</h3><p>Si une machine de production est compromise, elle ne doit pas pouvoir atteindre l'hyperviseur. Nous l'avons vérifié : le ping entre les deux réseaux échoue à 100 %.</p></div><div><h3>Un bon chiffre doit être expliqué</h3><p>9 Gbit/s, c'est impressionnant. Mais les machines sont sur le même serveur et échangent en mémoire. Ce n'est pas la vitesse d'un vrai câble, et il faut le dire.</p></div><div><h3>Un snapshot ne remplace pas un deuxième serveur</h3><p>Il répare vite une erreur de configuration. Mais si le serveur physique tombe, tout tombe avec lui. C'est là que j'ai compris l'intérêt de la haute disponibilité.</p></div></div><p class="lim"><b>Les limites, et la suite.</b> L'infrastructure tourne sur un seul hôte, en virtualisation imbriquée. La suite logique : un stockage partagé entre plusieurs serveurs, une supervision et des déploiements automatisés.</p></section>
+<section id="technique"><h2 class="mini">Pour les curieux</h2><p class="ctx">Projet de fin d'études DUT · équipe de 3 · encadrante : Mme Khadija Touya · soutenu le 10 juin 2026</p><div class="tags"><span>VMware ESXi</span><span>vCenter</span><span>Windows Server 2019</span><span>Active Directory</span><span>DNS / DHCP</span><span>vSwitch</span><span>RBAC</span><span>iPerf3</span></div>
+  <details><summary>Détails techniques</summary><div class="cols"><div><h4>Réalisation</h4><ul><li>ESXi en virtualisation imbriquée sous VMware Workstation, administré avec vCenter Server.</li><li>Windows Server 2019 : contrôleur de domaine Active Directory, DNS et DHCP. Poste client joint au domaine, GPO appliquées.</li><li>Deux vSwitch qui séparent la gestion de la production.</li><li>Plan d'adressage IP, dimensionnement CPU, RAM et stockage.</li></ul></div><div><h4>Sécurité et validation</h4><ul><li>Moindre privilège : RBAC dans vCenter avec 4 rôles, authentification via Active Directory.</li><li>Durcissement d'ESXi et du pare-feu Windows ; promiscuité, changement d'adresse MAC et transmission forgée désactivés.</li><li>Isolation vérifiée : un ping de la production vers la gestion échoue à 100 %.</li><li>Snapshots planifiés et restauration testée.</li></ul></div></div><p class="note">Le débit élevé s'explique par des échanges en mémoire entre machines du même hôte.</p></details></section>
+<a class="next c-llm" href="llm.html"><small>Projet suivant</small><b>Sécurité d'une IA</b><span>→</span></a>
+</main>
+<footer>© 2026 Haytam Touile · <a href="index.html#contact">Me contacter</a></footer>
+<script src="assets/site.js" defer></script>
+</body></html>
