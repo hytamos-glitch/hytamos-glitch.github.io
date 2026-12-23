@@ -38,17 +38,17 @@ dict(id='llm',nom="Sécurité d'une IA",titre='Attaquer puis défendre une IA',i
   ("Une IA confond la donnée et l'ordre","Une phrase cachée dans une facture suffit pour qu'elle réponde « facture réglée » alors que rien n'a été payé. Tout contenu extérieur doit être traité comme non fiable."),
   ("Les protections solides sont dans le code","Un filtre par mots se contourne en changeant la phrase. La confirmation humaine et le plafond de virement, eux, ne dépendent pas de ce que l'IA a compris.")],
  lim="La mesure porte sur 10 attaques, 3 essais chacune, avec un seul modèle. C'est un petit échantillon, pas une garantie."),
-dict(id='smartapply',nom='SmartApply',titre='Candidater sans mentir',etat='En développement',img='smartapply.jpg',photo='logo-smartapply.png',pos='50% 50%',poster='smartapply.jpg',
- val="Adapter son CV à chaque offre prend du temps, et beaucoup d'IA inventent. SmartApply fait gagner ce temps en restant fidèle à ce que la personne sait vraiment faire.",
- ctx='Projet personnel · application web en développement',tags='React|Supabase|PostgreSQL|Vercel|IA (Groq)',
- pb="Une IA qui rédige un CV peut ajouter une compétence que la personne n'a pas. Le candidat risque alors sa crédibilité devant l'entreprise.",
- fait="Je développe un site qui lit le CV, le compare à une offre, puis prépare un CV adapté et une lettre. Le candidat relit et valide chaque étape.",
- res="Le parcours complet fonctionne, du CV jusqu'au suivi des candidatures, avec un espace pour les entreprises. L'ouverture au public est en préparation.",
- nums=[('6','critères dans le score'),('4','modèles de CV'),('0','envoi sans accord')],
+dict(id='smartapply',nom='SmartApply',titre='Candidater sans mentir',plus='src/smartapply-plus.html',etat='Projet personnel, bientôt public',img='smartapply.jpg',photo='logo-smartapply.png',pos='50% 50%',poster='smartapply.jpg',
+ val="J'ai développé SmartApply parce que j'en avais besoin. Aujourd'hui, je l'ouvre au public sous le nom Embauchi.me, pour aider chacun à postuler vite, bien, et sans rien inventer.",
+ ctx='Projet personnel · application web, bientôt ouverte au public sous le nom Embauchi.me',tags='React|Supabase|PostgreSQL|Vercel|IA (Groq)|Français et arabe',
+ pb="Adapter son CV à chaque offre prend du temps. Une IA peut aider, mais elle peut aussi inventer une compétence, et le candidat perd alors sa crédibilité.",
+ fait="J'ai développé un site complet : il lit le CV, le compare à une offre, prépare le CV adapté et la lettre, puis suit la candidature. Le candidat garde la décision.",
+ res="Un outil né d'un besoin personnel devient un service pour les autres. Le candidat gagne du temps, comprend ses points faibles et envoie un dossier qu'il peut défendre.",
+ nums=[('0','envoi sans accord'),('204','comparaisons pour vérifier le score'),('370+','tests automatiques')],
  lec=[("L'IA rédige, le code décide","Le score de compatibilité est calculé par le code, jamais par l'IA. Chaque point renvoie à une preuve dans le profil, donc le candidat peut comprendre et vérifier."),
   ("Un PDF ne se lit pas comme une page","Un bug envoyait toutes les puces d'un CV à la fin. L'ordre interne d'un PDF n'est pas celui que l'œil voit : il a fallu relire le texte selon sa position."),
   ("La confiance vient du contrôle","Le site signale ce qui n'est pas dans le CV d'origine, et rien ne part sans validation. J'ai compris qu'une bonne IA doit aussi savoir s'arrêter.")],
- lim="Le score aide à se situer, il ne garantit pas une réponse. Les écrans montrés utilisent un candidat fictif."),
+ lim="Le score aide à se situer, il ne garantit ni entretien ni emploi. La suite : mesurer la qualité des textes de l'IA sur beaucoup plus de CV."),
 dict(id='pentest',nom='Plateforme de pentest',titre="Du scan au rapport, sans perdre le fil",etat='En développement',img='3d-pentest.webp',pos='50% 0',poster='3d-pentest.webp',scene="Chaîne d'un test d'intrusion en 3D : autorisation, scans isolés, accord humain, vérification et rapport",
  val="Un test d'intrusion produit des centaines de lignes, et peu de certitudes. Cette plateforme garde le périmètre, les preuves et la décision humaine au même endroit.",
  ctx='Projet personnel · application web en développement',tags='Python|FastAPI|React|TypeScript|PostgreSQL|Docker',
@@ -93,11 +93,12 @@ def page(k,p):
 </div></nav>
 <header class="ph-hero c-{i}">{f'<img src="assets/img/{p.get("photo",p["img"])}" alt="" style="object-position:{p["pos"]}">' if p['img'] else ''}
   <div><p class="num">Projet {k+1} sur {len(P)}{' · '+p['etat'] if p.get('etat') else ''}</p><h1>{p['titre']}</h1><p class="lead">{p['val']}</p>
-  <div class="cta"><a class="btn btn-w" href="#video">▶ La vidéo</a>{cta}</div></div>{'<small class="illu">Image d’illustration</small>' if p.get('photo','').startswith('photo-') else ''}</header>
+  <div class="cta">{'<a class="btn btn-w" href="#histoire">Pourquoi je l’ai créé</a><a class="btn btn-g" href="#public">Embauchi.me</a>' if p.get("plus") and not v else '<a class="btn btn-w" href="#video">▶ La vidéo</a>'+cta}</div></div>{'<small class="illu">Image d’illustration</small>' if p.get('photo','').startswith('photo-') else ''}</header>
 <main>
 <section class="valeur" aria-label="La valeur du projet"><div class="trio"><div><h2>Le problème</h2><p>{p['pb']}</p></div><div><h2>Ce que j'ai fait</h2><p>{p['fait']}</p></div><div><h2>Le résultat</h2><p>{p['res']}</p></div></div>
   <ul class="bign">{''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a,b in p['nums'])}</ul></section>
-<section id="video"><h2 class="big">La vidéo</h2><div class="vid">{vid}</div>{'<p class="sub">Voix en anglais (générée avec ElevenLabs), sous-titres en français.</p>' if v else ''}</section>
+{rd(p["plus"]) if p.get("plus") else ""}
+{"" if p.get("plus") and not v else f'''<section id="video"><h2 class="big">La vidéo</h2><div class="vid">{vid}</div>{'<p class="sub">Voix en anglais (générée avec ElevenLabs), sous-titres en français.</p>' if v else ''}</section>'''}
 {sc}
 <section id="compris"><h2 class="big">Ce que j'ai compris</h2><div class="lec">{''.join(f'<div><h3>{a}</h3><p>{b}</p></div>' for a,b in p['lec'])}</div><p class="lim"><b>Les limites, et la suite.</b> {p['lim']}</p></section>
 <section id="technique"><h2 class="mini">Pour les curieux</h2><p class="ctx">{p['ctx']}</p><div class="tags">{''.join(f'<span>{t}</span>' for t in p['tags'].split('|'))}</div>
