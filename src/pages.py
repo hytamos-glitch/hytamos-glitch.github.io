@@ -93,13 +93,12 @@ def page(k,p):
 </div></nav>
 <header class="ph-hero c-{i}">{f'<img src="assets/img/{p.get("photo",p["img"])}" alt="" style="object-position:{p["pos"]}">' if p['img'] else ''}
   <div><p class="num">Projet {k+1} sur {len(P)}{' · '+p['etat'] if p.get('etat') else ''}</p><h1>{p['titre']}</h1><p class="lead">{p['val']}</p>
-  <div class="cta">{'<a class="btn btn-w" href="#histoire">Pourquoi je l’ai créé</a><a class="btn btn-g" href="#public">Embauchi.me</a>' if p.get("plus") and not v else '<a class="btn btn-w" href="#video">▶ La vidéo</a>'+cta}</div></div>{'<small class="illu">Image d’illustration</small>' if p.get('photo','').startswith('photo-') else ''}</header>
+  <div class="cta">{'<a class="btn btn-w" href="#histoire">Pourquoi je l’ai créé</a><a class="btn btn-g" href="#public">Embauchi.me</a>' if p.get("plus") and not v else '<a class="btn btn-w" href="#video">▶ La vidéo</a>'+('<a class="btn btn-g" href="#public">Embauchi.me</a>' if p.get("plus") else cta)}</div></div>{'<small class="illu">Image d’illustration</small>' if p.get('photo','').startswith('photo-') else ''}</header>
 <main>
 <section class="valeur" aria-label="La valeur du projet"><div class="trio"><div><h2>Le problème</h2><p>{p['pb']}</p></div><div><h2>Ce que j'ai fait</h2><p>{p['fait']}</p></div><div><h2>Le résultat</h2><p>{p['res']}</p></div></div>
   <ul class="bign">{''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a,b in p['nums'])}</ul></section>
-{rd(p["plus"]) if p.get("plus") else ""}
 {"" if p.get("plus") and not v else f'''<section id="video"><h2 class="big">La vidéo</h2><div class="vid">{vid}</div>{'<p class="sub">Voix en anglais (générée avec ElevenLabs), sous-titres en français.</p>' if v else ''}</section>'''}
-{sc}
+{rd(p["plus"]) if p.get("plus") else ""}{sc}
 <section id="compris"><h2 class="big">Ce que j'ai compris</h2><div class="lec">{''.join(f'<div><h3>{a}</h3><p>{b}</p></div>' for a,b in p['lec'])}</div><p class="lim"><b>Les limites, et la suite.</b> {p['lim']}</p></section>
 <section id="technique"><h2 class="mini">Pour les curieux</h2><p class="ctx">{p['ctx']}</p><div class="tags">{''.join(f'<span>{t}</span>' for t in p['tags'].split('|'))}</div>
   <details><summary>Détails techniques</summary>{rd('src/details/'+i+'.html')}</details></section>
