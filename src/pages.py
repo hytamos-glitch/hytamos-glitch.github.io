@@ -5,7 +5,7 @@ R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 rd=lambda p:open(os.path.join(R,p),encoding='utf-8').read()
 G3='<canvas role="img" aria-label="{a}"></canvas><img class="fallback" src="assets/img/{f}" alt="" loading="lazy"><div class="cap" aria-live="polite"><b></b><p></p></div>'
 P=[
-dict(id='scada',nom='Sécurité SCADA',titre='Protéger une centrale solaire',img='centrale.jpg',pos='50% 78%',poster='3d-scada.webp',scene='Maquette 3D d\'une centrale solaire protégée par un pare-feu et supervisée par Splunk',
+dict(id='scada',nom='Sécurité SCADA',titre='Protéger une centrale solaire',img='centrale.jpg',photo='photo-scada.webp',pos='50% 40%',poster='3d-scada.webp',scene='Maquette 3D d\'une centrale solaire protégée par un pare-feu et supervisée par Splunk',
  val="Une attaque contre une centrale peut arrêter une production bien réelle. Ce projet place cinq barrières entre l'attaquant et les machines, puis vérifie qu'elles tiennent.",
  ctx='Stage NOMAC (ACWA Power), centrale Nour I · soutenu le 9 juin 2026',tags='FortiGate|VLAN / DMZ|IPsec|IDS/IPS|Splunk|Kali Linux|ScadaBR',
  pb="Les automates d'une centrale parlent en Modbus TCP, un protocole sans mot de passe ni chiffrement. Celui qui atteint le réseau peut leur donner des ordres.",
@@ -16,7 +16,7 @@ dict(id='scada',nom='Sécurité SCADA',titre='Protéger une centrale solaire',im
   ("Détecter et bloquer sont deux choses différentes","Pendant mes tests, des attaques ont été arrêtées, une autre a seulement été enregistrée. Sans les journaux de Splunk, je n'aurais pas vu la différence."),
   ("Une panne s'explique avant de se corriger","Deux cartes réseau en conflit sur Ubuntu, des dépendances de ScadaBR, des règles FortiGate à revoir : résoudre ces blocages m'a appris à faire un vrai diagnostic.")],
  lim="Les tests ont eu lieu dans un laboratoire simulé, pas sur la vraie centrale. Pour aller plus loin : chiffrer Modbus, ajouter la double authentification et des signatures industrielles à jour."),
-dict(id='cloud',nom='Cloud privé',titre='Construire un cloud privé',img='esxi.jpg',hero='3d-cloud.webp',pos='50% 0',poster='3d-cloud.webp',scene='Serveur physique ouvert en 3D dont sortent trois machines virtuelles réparties sur deux réseaux',
+dict(id='cloud',nom='Cloud privé',titre='Construire un cloud privé',img='esxi.jpg',photo='photo-cloud.webp',pos='60% 50%',poster='3d-cloud.webp',scene='Serveur physique ouvert en 3D dont sortent trois machines virtuelles réparties sur deux réseaux',
  val="Un seul serveur bien partagé peut remplacer plusieurs machines. Ce projet construit ce partage, le sécurise et prouve qu'il se remet d'une erreur en moins de deux minutes.",
  ctx="Projet de fin d'études DUT · équipe de 3 · encadrante : Mme Khadija Touya · soutenu le 10 juin 2026",tags='VMware ESXi|vCenter|Windows Server 2019|Active Directory|DNS / DHCP|vSwitch|RBAC|iPerf3',
  pb="Acheter un serveur par service coûte cher, et chacun reste souvent sous-utilisé. Mais tout réunir sur une machine crée un nouveau risque : une seule faille peut tout toucher.",
@@ -27,7 +27,7 @@ dict(id='cloud',nom='Cloud privé',titre='Construire un cloud privé',img='esxi.
   ("Un bon chiffre doit être expliqué","9 Gbit/s, c'est impressionnant. Mais les machines sont sur le même serveur et échangent en mémoire. Ce n'est pas la vitesse d'un vrai câble, et il faut le dire."),
   ("Un snapshot ne remplace pas un deuxième serveur","Il répare vite une erreur de configuration. Mais si le serveur physique tombe, tout tombe avec lui. C'est là que j'ai compris l'intérêt de la haute disponibilité.")],
  lim="L'infrastructure tourne sur un seul hôte, en virtualisation imbriquée. La suite logique : un stockage partagé entre plusieurs serveurs, une supervision et des déploiements automatisés."),
-dict(id='llm',nom="Sécurité d'une IA",titre='Attaquer puis défendre une IA',img='llm-confirme.jpg',hero='3d-llm.webp',pos='50% 0',poster='3d-llm.webp',scene='Assistant IA en 3D relié à ses outils, attaqué par une consigne cachée puis protégé par un garde-fou',
+dict(id='llm',nom="Sécurité d'une IA",titre='Attaquer puis défendre une IA',img='llm-confirme.jpg',photo='photo-llm.webp',pos='50% 30%',poster='3d-llm.webp',scene='Assistant IA en 3D relié à ses outils, attaqué par une consigne cachée puis protégé par un garde-fou',
  val="Les assistants IA commencent à agir à notre place. Ce projet montre comment une simple page web peut les tromper, et mesure ce que valent vraiment les protections.",
  ctx='Projet personnel open source · 2026 · aligné OWASP Top 10 for LLM',tags='OWASP LLM Top 10|Prompt injection|RAG|Python|FastAPI|Ollama|ChromaDB|Docker',
  pb="Un assistant qui lit des documents et prépare des virements peut recevoir un ordre caché dans un texte. Pour lui, une donnée et une consigne se ressemblent.",
@@ -38,7 +38,7 @@ dict(id='llm',nom="Sécurité d'une IA",titre='Attaquer puis défendre une IA',i
   ("Une IA confond la donnée et l'ordre","Une phrase cachée dans une facture suffit pour qu'elle réponde « facture réglée » alors que rien n'a été payé. Tout contenu extérieur doit être traité comme non fiable."),
   ("Les protections solides sont dans le code","Un filtre par mots se contourne en changeant la phrase. La confirmation humaine et le plafond de virement, eux, ne dépendent pas de ce que l'IA a compris.")],
  lim="La mesure porte sur 10 attaques, 3 essais chacune, avec un seul modèle. C'est un petit échantillon, pas une garantie."),
-dict(id='smartapply',nom='SmartApply',titre='Candidater sans mentir',etat='En développement',img='smartapply.jpg',pos='50% 0',poster='smartapply.jpg',
+dict(id='smartapply',nom='SmartApply',titre='Candidater sans mentir',etat='En développement',img='smartapply.jpg',photo='logo-smartapply.png',pos='50% 50%',poster='smartapply.jpg',
  val="Adapter son CV à chaque offre prend du temps, et beaucoup d'IA inventent. SmartApply fait gagner ce temps en restant fidèle à ce que la personne sait vraiment faire.",
  ctx='Projet personnel · application web en développement',tags='React|Supabase|PostgreSQL|Vercel|IA (Groq)',
  pb="Une IA qui rédige un CV peut ajouter une compétence que la personne n'a pas. Le candidat risque alors sa crédibilité devant l'entreprise.",
@@ -91,9 +91,9 @@ def page(k,p):
   <div class="menu" id="menu"><a href="index.html#projets">Tous les projets</a><a href="index.html#competences">Compétences</a><a href="index.html#apropos">À propos</a><a href="index.html#contact">Contact</a></div>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
 </div></nav>
-<header class="ph-hero c-{i}">{f'<img src="assets/img/{p.get("hero",p["img"])}" alt="" style="object-position:{p["pos"]}">' if p['img'] else ''}
+<header class="ph-hero c-{i}">{f'<img src="assets/img/{p.get("photo",p["img"])}" alt="" style="object-position:{p["pos"]}">' if p['img'] else ''}
   <div><p class="num">Projet {k+1} sur {len(P)}{' · '+p['etat'] if p.get('etat') else ''}</p><h1>{p['titre']}</h1><p class="lead">{p['val']}</p>
-  <div class="cta"><a class="btn btn-w" href="#video">▶ La vidéo</a>{cta}</div></div></header>
+  <div class="cta"><a class="btn btn-w" href="#video">▶ La vidéo</a>{cta}</div></div>{'<small class="illu">Image d’illustration</small>' if p.get('photo','').startswith('photo-') else ''}</header>
 <main>
 <section class="valeur" aria-label="La valeur du projet"><div class="trio"><div><h2>Le problème</h2><p>{p['pb']}</p></div><div><h2>Ce que j'ai fait</h2><p>{p['fait']}</p></div><div><h2>Le résultat</h2><p>{p['res']}</p></div></div>
   <ul class="bign">{''.join(f'<li><b>{a}</b><span>{b}</span></li>' for a,b in p['nums'])}</ul></section>
@@ -112,8 +112,8 @@ for k,p in enumerate(P): open(os.path.join(R,p['id']+'.html'),'w',encoding='utf-
 # liste des projets de l'accueil
 def carte(k,p):
     a,b=p['nums'][0] if p['id']!='llm' else ('23 → 1','attaques réussies sur 30')
-    im=f'<img src="assets/img/{p["poster"]}" alt="" loading="lazy">' if p['poster'] else FLOW.replace('ph flow','flow')
-    return f'''<a class="pj" href="{p['id']}.html"><div class="pj-i">{im}</div><div class="pj-t"><p class="num">Projet {k+1}{' · '+p['etat'] if p.get('etat') else (' · 3D')}</p><h3>{p['nom']}</h3><p>{p['val']}</p><p class="kn"><b>{a}</b> {b}</p><span class="go">Voir le projet →</span></div></a>'''
+    im=f'<img src="assets/img/{p.get("photo",p["poster"])}" alt="" loading="lazy">'
+    return f'''<a class="pj" href="{p['id']}.html"><div class="pj-i i-{p["id"]}">{im}</div><div class="pj-t"><p class="num">Projet {k+1}{' · '+p['etat'] if p.get('etat') else (' · 3D')}</p><h3>{p['nom']}</h3><p>{p['val']}</p><p class="kn"><b>{a}</b> {b}</p><span class="go">Voir le projet →</span></div></a>'''
 new='<!--projets-->\n'+'\n'.join(carte(k,p) for k,p in enumerate(P))+'\n<!--/projets-->'
 if '<!--projets-->' in idx: idx=re.sub(r'<!--projets-->.*?<!--/projets-->',lambda m:new,idx,flags=re.S);open(os.path.join(R,'index.html'),'w',encoding='utf-8',newline='\n').write(idx)
 print(len(P),'pages')
